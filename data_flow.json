@@ -1,472 +1,472 @@
 {
- "date": "20261207",
- "generated": "2026-12-07 22:05",
+ "date": "20261211",
+ "generated": "2026-12-11 01:54",
  "industry_in": [
   {
-   "name": "食品饮料",
-   "pct": 2.21,
-   "mainflow": 2008878848.0,
-   "mainflow_pct": 4.04
+   "name": "公用事业",
+   "pct": 0.99,
+   "mainflow": 579694848.0,
+   "mainflow_pct": 6.19
   },
   {
-   "name": "白酒Ⅲ",
-   "pct": 4.22,
-   "mainflow": 1618097152.0,
-   "mainflow_pct": 6.88
+   "name": "电力",
+   "pct": 1.11,
+   "mainflow": 553989728.0,
+   "mainflow_pct": 6.64
   },
   {
-   "name": "白酒Ⅱ",
-   "pct": 4.22,
-   "mainflow": 1618097152.0,
-   "mainflow_pct": 6.88
+   "name": "粮油加工",
+   "pct": 2.06,
+   "mainflow": 406001790.0,
+   "mainflow_pct": 30.67
   },
   {
-   "name": "其他电子Ⅲ",
-   "pct": -2.41,
-   "mainflow": 965306384.0,
-   "mainflow_pct": 5.59
+   "name": "农药",
+   "pct": 0.32,
+   "mainflow": 306148360.0,
+   "mainflow_pct": 18.45
   },
   {
-   "name": "其他电子Ⅱ",
-   "pct": -2.41,
-   "mainflow": 965306384.0,
-   "mainflow_pct": 5.59
+   "name": "农化制品",
+   "pct": 0.07,
+   "mainflow": 284485824.0,
+   "mainflow_pct": 9.32
   },
   {
-   "name": "医院",
-   "pct": 2.93,
-   "mainflow": 754752528.0,
-   "mainflow_pct": 13.42
+   "name": "体外诊断",
+   "pct": -0.4,
+   "mainflow": 257965488.0,
+   "mainflow_pct": 15.46
   },
   {
-   "name": "医疗服务",
-   "pct": -0.05,
-   "mainflow": 598994880.0,
-   "mainflow_pct": 3.57
+   "name": "医疗器械",
+   "pct": -0.69,
+   "mainflow": 247861808.0,
+   "mainflow_pct": 5.84
   },
   {
-   "name": "医药生物",
+   "name": "火力发电",
+   "pct": 1.18,
+   "mainflow": 204534772.0,
+   "mainflow_pct": 6.83
+  },
+  {
+   "name": "水力发电",
+   "pct": 1.02,
+   "mainflow": 171796320.0,
+   "mainflow_pct": 9.78
+  },
+  {
+   "name": "钢铁",
    "pct": -0.36,
-   "mainflow": 591114032.0,
-   "mainflow_pct": 0.8
+   "mainflow": 171321543.0,
+   "mainflow_pct": 10.16
   },
   {
-   "name": "交通运输",
-   "pct": 0.63,
-   "mainflow": 543845072.0,
-   "mainflow_pct": 2.55
+   "name": "动力煤",
+   "pct": 0.54,
+   "mainflow": 170036446.0,
+   "mainflow_pct": 8.31
   },
   {
-   "name": "饮料乳品",
-   "pct": 2.59,
-   "mainflow": 528440800.0,
-   "mainflow_pct": 5.42
+   "name": "农产品加工",
+   "pct": 0.87,
+   "mainflow": 164409072.0,
+   "mainflow_pct": 4.76
   },
   {
-   "name": "白色家电",
-   "pct": 2.34,
-   "mainflow": 489392240.0,
-   "mainflow_pct": 6.02
+   "name": "煤炭",
+   "pct": 0.46,
+   "mainflow": 161471168.0,
+   "mainflow_pct": 5.95
   },
   {
-   "name": "贵金属",
-   "pct": 2.19,
-   "mainflow": 478596464.0,
-   "mainflow_pct": 3.6
+   "name": "煤炭开采",
+   "pct": 0.34,
+   "mainflow": 159646176.0,
+   "mainflow_pct": 6.58
   },
   {
-   "name": "住宅开发",
-   "pct": 0.05,
-   "mainflow": 475915584.0,
-   "mainflow_pct": 5.23
-  },
-  {
-   "name": "乳品",
-   "pct": 2.45,
-   "mainflow": 441665776.0,
-   "mainflow_pct": 6.33
-  },
-  {
-   "name": "美容护理",
-   "pct": 1.59,
-   "mainflow": 420851788.0,
-   "mainflow_pct": 10.67
+   "name": "普钢",
+   "pct": 0.18,
+   "mainflow": 159065715.0,
+   "mainflow_pct": 12.99
   }
  ],
  "concept_in": [
   {
-   "name": "超级品牌",
-   "pct": 1.9,
-   "mainflow": 2617053696.0,
-   "mainflow_pct": 7.17
-  },
-  {
-   "name": "茅指数",
-   "pct": 1.18,
-   "mainflow": 2522329856.0,
-   "mainflow_pct": 2.79
-  },
-  {
-   "name": "电商概念",
-   "pct": 0.52,
-   "mainflow": 1948843776.0,
-   "mainflow_pct": 2.05
-  },
-  {
-   "name": "味蕾经济",
-   "pct": 1.86,
-   "mainflow": 1777496832.0,
-   "mainflow_pct": 4.29
-  },
-  {
-   "name": "酿酒概念",
-   "pct": 3.6,
-   "mainflow": 1734597888.0,
-   "mainflow_pct": 6.19
-  },
-  {
-   "name": "破净股",
-   "pct": 0.24,
-   "mainflow": 1642864896.0,
-   "mainflow_pct": 1.54
-  },
-  {
-   "name": "白酒",
-   "pct": 2.48,
-   "mainflow": 1627803440.0,
-   "mainflow_pct": 5.9
-  },
-  {
-   "name": "婴童概念",
-   "pct": 0.48,
-   "mainflow": 1440155632.0,
-   "mainflow_pct": 5.6
-  },
-  {
-   "name": "养老概念",
-   "pct": 0.21,
-   "mainflow": 1384496704.0,
-   "mainflow_pct": 3.72
-  },
-  {
-   "name": "证金持股",
-   "pct": 0.87,
-   "mainflow": 1255988992.0,
-   "mainflow_pct": 3.1
-  },
-  {
-   "name": "消费风格",
-   "pct": 2.29,
-   "mainflow": 1249546240.0,
-   "mainflow_pct": 1.62
-  },
-  {
    "name": "新零售",
-   "pct": 0.62,
-   "mainflow": 1217861584.0,
-   "mainflow_pct": 2.98
+   "pct": 0.23,
+   "mainflow": 691920704.0,
+   "mainflow_pct": 4.73
   },
   {
-   "name": "低价股",
-   "pct": -0.42,
-   "mainflow": 1208564000.0,
-   "mainflow_pct": 3.97
+   "name": "数据安全",
+   "pct": -0.17,
+   "mainflow": 430745296.0,
+   "mainflow_pct": 2.77
   },
   {
-   "name": "低市净率",
-   "pct": 0.49,
-   "mainflow": 1152753664.0,
-   "mainflow_pct": 3.43
+   "name": "粮食概念",
+   "pct": 1.3,
+   "mainflow": 424079616.0,
+   "mainflow_pct": 9.93
   },
   {
-   "name": "脑机接口",
-   "pct": 0.19,
-   "mainflow": 947072544.0,
-   "mainflow_pct": 4.33
+   "name": "乳业",
+   "pct": 0.96,
+   "mainflow": 410875408.0,
+   "mainflow_pct": 9.24
+  },
+  {
+   "name": "绿色电力",
+   "pct": 0.22,
+   "mainflow": 363466928.0,
+   "mainflow_pct": 3.06
+  },
+  {
+   "name": "数字水印",
+   "pct": -0.3,
+   "mainflow": 344927344.0,
+   "mainflow_pct": 6.33
+  },
+  {
+   "name": "农药兽药",
+   "pct": 0.12,
+   "mainflow": 303135191.0,
+   "mainflow_pct": 15.52
+  },
+  {
+   "name": "草甘膦",
+   "pct": 0.43,
+   "mainflow": 287033104.0,
+   "mainflow_pct": 24.52
+  },
+  {
+   "name": "维生素",
+   "pct": -0.39,
+   "mainflow": 267197555.0,
+   "mainflow_pct": 13.54
+  },
+  {
+   "name": "天津自贸区",
+   "pct": 0.44,
+   "mainflow": 259572064.0,
+   "mainflow_pct": 17.94
+  },
+  {
+   "name": "社区团购",
+   "pct": 0.65,
+   "mainflow": 217360868.0,
+   "mainflow_pct": 7.06
+  },
+  {
+   "name": "参股券商",
+   "pct": -0.09,
+   "mainflow": 206993760.0,
+   "mainflow_pct": 1.73
+  },
+  {
+   "name": "抽水蓄能",
+   "pct": 0.02,
+   "mainflow": 205442272.0,
+   "mainflow_pct": 5.8
+  },
+  {
+   "name": "红利股",
+   "pct": -0.01,
+   "mainflow": 185695648.0,
+   "mainflow_pct": 1.65
+  },
+  {
+   "name": "数字货币",
+   "pct": -0.6,
+   "mainflow": 172576432.0,
+   "mainflow_pct": 1.12
   }
  ],
  "stock_in": [
   {
-   "code": "000858",
-   "name": "五 粮 液",
-   "pct": 3.2,
-   "mainflow": 704576592.0,
-   "mainflow_pct": 17.51
+   "code": "600127",
+   "name": "金健米业",
+   "pct": 10.0,
+   "mainflow": 396078303.0,
+   "mainflow_pct": 35.73
   },
   {
-   "code": "000062",
-   "name": "深圳华强",
-   "pct": 10.01,
-   "mainflow": 647323984.0,
-   "mainflow_pct": 14.86
+   "code": "000525",
+   "name": "红太阳",
+   "pct": 10.02,
+   "mainflow": 296782564.0,
+   "mainflow_pct": 33.97
   },
   {
-   "code": "600519",
-   "name": "贵州茅台",
-   "pct": 1.31,
-   "mainflow": 491415728.0,
-   "mainflow_pct": 7.46
+   "code": "002432",
+   "name": "九安医疗",
+   "pct": 10.0,
+   "mainflow": 261189493.0,
+   "mainflow_pct": 22.52
   },
   {
-   "code": "002173",
-   "name": "创新医疗",
-   "pct": 10.01,
-   "mainflow": 407694171.0,
-   "mainflow_pct": 27.37
+   "code": "000530",
+   "name": "冰山冷热",
+   "pct": 9.98,
+   "mainflow": 194686383.0,
+   "mainflow_pct": 14.89
   },
   {
-   "code": "002195",
-   "name": "岩山科技",
+   "code": "000409",
+   "name": "云鼎科技",
+   "pct": 10.0,
+   "mainflow": 155410687.0,
+   "mainflow_pct": 40.93
+  },
+  {
+   "code": "600126",
+   "name": "杭钢股份",
    "pct": 10.04,
-   "mainflow": 354133762.0,
-   "mainflow_pct": 54.63
+   "mainflow": 155231971.0,
+   "mainflow_pct": 24.58
   },
   {
-   "code": "600887",
-   "name": "伊利股份",
-   "pct": 4.67,
-   "mainflow": 341209072.0,
-   "mainflow_pct": 8.24
-  },
-  {
-   "code": "003006",
-   "name": "百亚股份",
-   "pct": -0.58,
-   "mainflow": 312312656.0,
-   "mainflow_pct": 38.03
-  },
-  {
-   "code": "603118",
-   "name": "共进股份",
-   "pct": 9.99,
-   "mainflow": 291048510.0,
-   "mainflow_pct": 45.51
-  },
-  {
-   "code": "002396",
-   "name": "星网锐捷",
-   "pct": 4.39,
-   "mainflow": 286881248.0,
-   "mainflow_pct": 10.75
-  },
-  {
-   "code": "601766",
-   "name": "中国中车",
-   "pct": 2.37,
-   "mainflow": 269687220.0,
-   "mainflow_pct": 21.34
-  },
-  {
-   "code": "601211",
-   "name": "国泰海通",
-   "pct": -1.78,
-   "mainflow": 269539088.0,
-   "mainflow_pct": 15.51
-  },
-  {
-   "code": "000333",
-   "name": "美的集团",
-   "pct": 0.69,
-   "mainflow": 261949920.0,
-   "mainflow_pct": 7.66
+   "code": "000759",
+   "name": "中百集团",
+   "pct": 9.96,
+   "mainflow": 135244980.0,
+   "mainflow_pct": 29.48
   },
   {
    "code": "600900",
    "name": "长江电力",
-   "pct": 0.0,
-   "mainflow": 237020944.0,
-   "mainflow_pct": 7.8
+   "pct": 0.86,
+   "mainflow": 132228175.0,
+   "mainflow_pct": 13.87
   },
   {
-   "code": "002268",
-   "name": "电科网安",
-   "pct": 9.99,
-   "mainflow": 221397168.0,
-   "mainflow_pct": 7.41
+   "code": "002017",
+   "name": "东信和平",
+   "pct": 10.0,
+   "mainflow": 129771539.0,
+   "mainflow_pct": 12.47
   },
   {
-   "code": "002076",
-   "name": "星光股份",
-   "pct": 9.86,
-   "mainflow": 206506086.0,
-   "mainflow_pct": 47.87
-  },
-  {
-   "code": "600418",
-   "name": "江淮汽车",
-   "pct": 1.58,
-   "mainflow": 205677109.0,
-   "mainflow_pct": 12.84
-  },
-  {
-   "code": "002065",
-   "name": "东华软件",
-   "pct": 8.71,
-   "mainflow": 205649472.0,
-   "mainflow_pct": 6.74
-  },
-  {
-   "code": "600489",
-   "name": "中金黄金",
-   "pct": 3.2,
-   "mainflow": 196116620.0,
-   "mainflow_pct": 14.11
-  },
-  {
-   "code": "601006",
-   "name": "大秦铁路",
-   "pct": 1.27,
-   "mainflow": 189679629.0,
-   "mainflow_pct": 24.54
-  },
-  {
-   "code": "002594",
-   "name": "比亚迪",
-   "pct": 1.98,
-   "mainflow": 187278264.0,
-   "mainflow_pct": 8.1
-  }
- ],
- "stock_out": [
-  {
-   "code": "600410",
-   "name": "华胜天成",
-   "pct": 3.6,
-   "mainflow": -2428875536.0,
-   "mainflow_pct": -19.2
-  },
-  {
-   "code": "002384",
-   "name": "东山精密",
-   "pct": -9.59,
-   "mainflow": -1330105568.0,
-   "mainflow_pct": -11.8
-  },
-  {
-   "code": "601138",
-   "name": "工业富联",
-   "pct": -7.29,
-   "mainflow": -1123414048.0,
-   "mainflow_pct": -16.04
-  },
-  {
-   "code": "000066",
-   "name": "中国长城",
-   "pct": 2.68,
-   "mainflow": -1019160704.0,
-   "mainflow_pct": -11.92
-  },
-  {
-   "code": "600183",
-   "name": "生益科技",
-   "pct": -6.97,
-   "mainflow": -974182016.0,
-   "mainflow_pct": -16.38
-  },
-  {
-   "code": "603986",
-   "name": "兆易创新",
-   "pct": -5.77,
-   "mainflow": -762237712.0,
-   "mainflow_pct": -8.9
-  },
-  {
-   "code": "600895",
-   "name": "张江高科",
-   "pct": -9.99,
-   "mainflow": -618890096.0,
-   "mainflow_pct": -23.75
-  },
-  {
-   "code": "002086",
-   "name": "东方海洋",
-   "pct": 8.15,
-   "mainflow": -601883104.0,
-   "mainflow_pct": -13.36
-  },
-  {
-   "code": "600839",
-   "name": "四川长虹",
-   "pct": 7.67,
-   "mainflow": -592864848.0,
-   "mainflow_pct": -7.05
-  },
-  {
-   "code": "002463",
-   "name": "沪电股份",
-   "pct": -8.43,
-   "mainflow": -590301408.0,
-   "mainflow_pct": -9.53
-  },
-  {
-   "code": "600487",
-   "name": "亨通光电",
-   "pct": -5.88,
-   "mainflow": -412763600.0,
-   "mainflow_pct": -8.5
-  },
-  {
-   "code": "603501",
-   "name": "豪威集团",
-   "pct": -10.0,
-   "mainflow": -382041434.0,
-   "mainflow_pct": -22.89
-  },
-  {
-   "code": "002916",
-   "name": "深南电路",
-   "pct": -7.44,
-   "mainflow": -378229952.0,
-   "mainflow_pct": -9.47
+   "code": "600571",
+   "name": "信雅达",
+   "pct": 10.05,
+   "mainflow": 127903156.0,
+   "mainflow_pct": 43.36
   },
   {
    "code": "000158",
    "name": "常山北明",
-   "pct": -1.94,
-   "mainflow": -355616416.0,
-   "mainflow_pct": -4.61
+   "pct": 2.99,
+   "mainflow": 120127632.0,
+   "mainflow_pct": 3.07
   },
   {
-   "code": "600036",
-   "name": "招商银行",
-   "pct": 0.62,
-   "mainflow": -329717472.0,
-   "mainflow_pct": -7.27
+   "code": "601088",
+   "name": "中国神华",
+   "pct": 1.52,
+   "mainflow": 112293713.0,
+   "mainflow_pct": 13.57
   },
   {
-   "code": "600186",
-   "name": "莲花控股",
-   "pct": -7.63,
-   "mainflow": -297465485.0,
-   "mainflow_pct": -14.64
+   "code": "002268",
+   "name": "电科网安",
+   "pct": 4.19,
+   "mainflow": 96964830.0,
+   "mainflow_pct": 8.19
   },
   {
-   "code": "002226",
-   "name": "江南化工",
-   "pct": -10.05,
-   "mainflow": -279948846.0,
-   "mainflow_pct": -21.13
+   "code": "000818",
+   "name": "航锦科技",
+   "pct": 10.02,
+   "mainflow": 91249902.0,
+   "mainflow_pct": 34.51
+  },
+  {
+   "code": "003029",
+   "name": "吉大正元",
+   "pct": 7.16,
+   "mainflow": 88827420.0,
+   "mainflow_pct": 16.35
+  },
+  {
+   "code": "000555",
+   "name": "神州信息",
+   "pct": 2.43,
+   "mainflow": 81501844.0,
+   "mainflow_pct": 7.95
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "pct": 9.99,
+   "mainflow": 72939750.0,
+   "mainflow_pct": 73.03
+  },
+  {
+   "code": "605179",
+   "name": "一鸣食品",
+   "pct": 10.02,
+   "mainflow": 72605944.0,
+   "mainflow_pct": 19.4
+  },
+  {
+   "code": "000651",
+   "name": "格力电器",
+   "pct": 0.94,
+   "mainflow": 71848171.0,
+   "mainflow_pct": 12.6
+  },
+  {
+   "code": "600396",
+   "name": "华电辽能",
+   "pct": 7.53,
+   "mainflow": 67635300.0,
+   "mainflow_pct": 11.94
+  }
+ ],
+ "stock_out": [
+  {
+   "code": "600839",
+   "name": "四川长虹",
+   "pct": -7.43,
+   "mainflow": -502230352.0,
+   "mainflow_pct": -23.06
+  },
+  {
+   "code": "601138",
+   "name": "工业富联",
+   "pct": -4.72,
+   "mainflow": -335217218.0,
+   "mainflow_pct": -24.14
+  },
+  {
+   "code": "603986",
+   "name": "兆易创新",
+   "pct": -5.13,
+   "mainflow": -300940288.0,
+   "mainflow_pct": -15.23
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "pct": -1.05,
+   "mainflow": -290602994.0,
+   "mainflow_pct": -20.49
+  },
+  {
+   "code": "600410",
+   "name": "华胜天成",
+   "pct": -1.44,
+   "mainflow": -289059936.0,
+   "mainflow_pct": -11.08
+  },
+  {
+   "code": "002475",
+   "name": "立讯精密",
+   "pct": -3.94,
+   "mainflow": -276609336.0,
+   "mainflow_pct": -25.5
   },
   {
    "code": "002642",
    "name": "荣联科技",
-   "pct": -2.32,
-   "mainflow": -259987136.0,
-   "mainflow_pct": -8.68
+   "pct": 5.71,
+   "mainflow": -270882144.0,
+   "mainflow_pct": -11.73
   },
   {
-   "code": "603228",
-   "name": "景旺电子",
-   "pct": -6.31,
-   "mainflow": -237610494.0,
-   "mainflow_pct": -10.54
+   "code": "002371",
+   "name": "北方华创",
+   "pct": -5.63,
+   "mainflow": -267704112.0,
+   "mainflow_pct": -12.24
   },
   {
-   "code": "600198",
-   "name": "大唐电信",
-   "pct": 4.12,
-   "mainflow": -231933941.0,
-   "mainflow_pct": -16.92
+   "code": "002384",
+   "name": "东山精密",
+   "pct": -5.19,
+   "mainflow": -258428156.0,
+   "mainflow_pct": -13.94
+  },
+  {
+   "code": "601579",
+   "name": "会稽山",
+   "pct": -4.1,
+   "mainflow": -257556855.0,
+   "mainflow_pct": -22.29
+  },
+  {
+   "code": "600584",
+   "name": "长电科技",
+   "pct": -4.42,
+   "mainflow": -237381675.0,
+   "mainflow_pct": -16.53
+  },
+  {
+   "code": "601899",
+   "name": "紫金矿业",
+   "pct": -3.46,
+   "mainflow": -218961696.0,
+   "mainflow_pct": -14.12
+  },
+  {
+   "code": "000338",
+   "name": "潍柴动力",
+   "pct": -4.29,
+   "mainflow": -211157895.0,
+   "mainflow_pct": -29.49
+  },
+  {
+   "code": "002463",
+   "name": "沪电股份",
+   "pct": -4.63,
+   "mainflow": -205854968.0,
+   "mainflow_pct": -19.46
+  },
+  {
+   "code": "002261",
+   "name": "拓维信息",
+   "pct": -4.62,
+   "mainflow": -197771072.0,
+   "mainflow_pct": -8.82
+  },
+  {
+   "code": "000938",
+   "name": "紫光股份",
+   "pct": -3.53,
+   "mainflow": -195211686.0,
+   "mainflow_pct": -24.18
+  },
+  {
+   "code": "002148",
+   "name": "北纬科技",
+   "pct": -3.49,
+   "mainflow": -141894462.0,
+   "mainflow_pct": -23.62
+  },
+  {
+   "code": "000858",
+   "name": "五 粮 液",
+   "pct": -1.78,
+   "mainflow": -136250653.0,
+   "mainflow_pct": -15.08
+  },
+  {
+   "code": "600183",
+   "name": "生益科技",
+   "pct": -4.43,
+   "mainflow": -136208214.0,
+   "mainflow_pct": -14.73
+  },
+  {
+   "code": "600487",
+   "name": "亨通光电",
+   "pct": -3.74,
+   "mainflow": -135908056.0,
+   "mainflow_pct": -15.95
   }
  ]
 }
