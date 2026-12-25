@@ -1,34 +1,34 @@
 {
- "date": "20261224",
- "generated": "2026-12-24 15:54",
+ "date": "20261225",
+ "generated": "2026-12-25 15:57",
  "assets": [
   {
    "code": "DJIA",
    "name": "道琼斯",
    "group": "美股",
-   "price": 50510.89,
-   "chg": 0.81
+   "price": 50539.15,
+   "chg": 0.86
   },
   {
    "code": "SPX",
    "name": "标普500",
    "group": "美股",
-   "price": 7432.41,
-   "chg": 0.73
+   "price": 7430.93,
+   "chg": 0.71
   },
   {
    "code": "NDX",
    "name": "纳斯达克",
    "group": "美股",
-   "price": 25234.8,
-   "chg": 0.82
+   "price": 25187.15,
+   "chg": 0.63
   },
   {
    "code": "UDI",
    "name": "美元指数",
    "group": "外汇",
-   "price": 106.09,
-   "chg": -0.23
+   "price": 106.15,
+   "chg": 0.02
   },
   {
    "code": "HSI",
@@ -41,9 +41,9 @@
    "code": "N225",
    "name": "日经225",
    "group": "亚太",
-   "price": 60615.39,
-   "chg": 0.7
+   "price": 60245.04,
+   "chg": -0.61
   }
  ],
- "us_avg": 0.79
+ "us_avg": 0.73
 }
