@@ -1,80 +1,9 @@
 {
-  "date": "20261228",
-  "prev_date": "20261225",
-  "generated": "2026-12-29 03:22",
-  "indexes": [
-    {
-      "code": "000001",
-      "name": "上证指数",
-      "price": 3553.67,
-      "pct": -0.11,
-      "chg": -4.07,
-      "amount": 520528463380.2,
-      "up": 881,
-      "down": 1381,
-      "flat": 93
-    },
-    {
-      "code": "399001",
-      "name": "深证成指",
-      "price": 10274.88,
-      "pct": -0.34,
-      "chg": -35.17,
-      "amount": 614082722575.5422,
-      "up": 1043,
-      "down": 1804,
-      "flat": 90
-    },
-    {
-      "code": "399006",
-      "name": "创业板指",
-      "price": 2194.4,
-      "pct": 0.23,
-      "chg": 5.07,
-      "amount": 278026931353.66,
-      "up": 479,
-      "down": 903,
-      "flat": 30
-    },
-    {
-      "code": "000688",
-      "name": "科创50",
-      "price": 1212.07,
-      "pct": -1.83,
-      "chg": -22.55,
-      "amount": 61125312689.1,
-      "up": 11,
-      "down": 37,
-      "flat": 2
-    },
-    {
-      "code": "399905",
-      "name": "中证 500",
-      "price": 6311.96,
-      "pct": -0.09,
-      "chg": -5.81,
-      "amount": 203000025128.3,
-      "up": 267,
-      "down": 220,
-      "flat": 13
-    },
-    {
-      "code": "000016",
-      "name": "上证50",
-      "price": 2748.94,
-      "pct": -0.1,
-      "chg": -2.76,
-      "amount": 88163368548.0,
-      "up": 27,
-      "down": 23,
-      "flat": 0
-    }
-  ],
+  "date": "20261229",
+  "prev_date": "20261228",
+  "generated": "2026-12-30 00:44",
+  "indexes": [],
   "amount_hist": [
-    [
-      "2026-12-21",
-      955769855.0
-    ],
     [
       "2026-12-22",
       949133153.0
@@ -94,4951 +23,83 @@
     [
       "2026-12-28",
       836109869.0
+    ],
+    [
+      "2026-12-29",
+      884050335.0
     ]
   ],
-  "turnover_today": 1134611185955.7422,
-  "zt_count": 44,
-  "zb_count": 16,
-  "dt_count": 46,
-  "zt_prev_count": 24,
+  "turnover_today": null,
+  "zt_count": 60,
+  "zb_count": 15,
+  "dt_count": 15,
+  "zt_prev_count": 44,
   "lb_counter": {
-    "3": 1,
-    "1": 38,
-    "2": 5
+    "1": 53,
+    "2": 6,
+    "4": 1
   },
-  "max_lb": 3,
-  "promote_count": 6,
-  "promote_rate": 25.0,
+  "max_lb": 4,
+  "promote_count": 7,
+  "promote_rate": 15.9,
   "sentiment": {
-    "temp": 4.1,
+    "temp": 4.9,
     "label": "中性",
     "tone": "mid",
-    "seal_rate": 73.3,
+    "seal_rate": 80.0,
     "detail": {
-      "zt": 13.2,
-      "seal": 16.7,
-      "lb": 4.2,
-      "prom": 6.7
+      "zt": 18.0,
+      "seal": 20.0,
+      "lb": 8.3,
+      "prom": 2.6
     }
   },
-  "industries": [
-    {
-      "code": "BK1592",
-      "name": "通信线缆及配套",
-      "pct": 5.13,
-      "netflow": 1772914752.0,
-      "up": 12,
-      "down": 2,
-      "netrate": 14.09,
-      "pct5": -11.35,
-      "pct20": -10.61
-    },
-    {
-      "code": "BK1518",
-      "name": "种子",
-      "pct": 3.08,
-      "netflow": 164135556.0,
-      "up": 10,
-      "down": 0,
-      "netrate": 10.17,
-      "pct5": -1.68,
-      "pct20": -2.97
-    },
-    {
-      "code": "BK1462",
-      "name": "玻纤制造",
-      "pct": 3.04,
-      "netflow": 373201536.0,
-      "up": 8,
-      "down": 0,
-      "netrate": 8.41,
-      "pct5": -7.42,
-      "pct20": -12.57
-    },
-    {
-      "code": "BK1401",
-      "name": "纺织服装设备",
-      "pct": 2.58,
-      "netflow": 100873248.0,
-      "up": 8,
-      "down": 6,
-      "netrate": 6.03,
-      "pct5": -3.17,
-      "pct20": -4.73
-    },
-    {
-      "code": "BK1395",
-      "name": "机床工具",
-      "pct": 2.56,
-      "netflow": 559256464.0,
-      "up": 17,
-      "down": 4,
-      "netrate": 5.86
-    },
-    {
-      "code": "BK1487",
-      "name": "公路货运",
-      "pct": 2.42,
-      "netflow": 20082418.0,
-      "up": 4,
-      "down": 0,
-      "netrate": 7.45
-    },
-    {
-      "code": "BK1515",
-      "name": "粮食种植",
-      "pct": 2.37,
-      "netflow": -5601828.0,
-      "up": 2,
-      "down": 0,
-      "netrate": -1.26
-    },
-    {
-      "code": "BK0546",
-      "name": "玻璃玻纤",
-      "pct": 2.16,
-      "netflow": 334144224.0,
-      "up": 14,
-      "down": 0,
-      "netrate": 5.91
-    },
-    {
-      "code": "BK1261",
-      "name": "种植业",
-      "pct": 1.85,
-      "netflow": 157221800.0,
-      "up": 19,
-      "down": 2,
-      "netrate": 5.87
-    },
-    {
-      "code": "BK1380",
-      "name": "水力发电",
-      "pct": 1.84,
-      "netflow": 39764640.0,
-      "up": 10,
-      "down": 1,
-      "netrate": 0.92
-    },
-    {
-      "code": "BK1587",
-      "name": "电信运营商",
-      "pct": 1.8,
-      "netflow": 219950336.0,
-      "up": 3,
-      "down": 0,
-      "netrate": 7.65
-    },
-    {
-      "code": "BK1481",
-      "name": "港口",
-      "pct": 1.6,
-      "netflow": -33962144.0,
-      "up": 13,
-      "down": 3,
-      "netrate": -0.93
-    },
-    {
-      "code": "BK1626",
-      "name": "稀土",
-      "pct": 1.58,
-      "netflow": 80603808.0,
-      "up": 3,
-      "down": 1,
-      "netrate": 0.88
-    },
-    {
-      "code": "BK1304",
-      "name": "锂电专用设备",
-      "pct": 1.51,
-      "netflow": -34613274.0,
-      "up": 14,
-      "down": 5,
-      "netrate": -0.74
-    },
-    {
-      "code": "BK1465",
-      "name": "防水材料",
-      "pct": 1.45,
-      "netflow": 799992.0,
-      "up": 1,
-      "down": 1,
-      "netrate": 0.26
-    },
-    {
-      "code": "BK1470",
-      "name": "房屋建设Ⅲ",
-      "pct": 1.41,
-      "netflow": 53417105.0,
-      "up": 5,
-      "down": 3,
-      "netrate": 3.05
-    },
-    {
-      "code": "BK1246",
-      "name": "房屋建设Ⅱ",
-      "pct": 1.41,
-      "netflow": 53417105.0,
-      "up": 5,
-      "down": 3,
-      "netrate": 3.05
-    },
-    {
-      "code": "BK1384",
-      "name": "航空装备Ⅲ",
-      "pct": 1.4,
-      "netflow": 100431616.0,
-      "up": 36,
-      "down": 14,
-      "netrate": 0.96
-    },
-    {
-      "code": "BK1231",
-      "name": "航空装备Ⅱ",
-      "pct": 1.4,
-      "netflow": 100431616.0,
-      "up": 36,
-      "down": 14,
-      "netrate": 0.96
-    },
-    {
-      "code": "BK1302",
-      "name": "电池化学品",
-      "pct": 1.37,
-      "netflow": 775050752.0,
-      "up": 31,
-      "down": 14,
-      "netrate": 4.47
-    },
-    {
-      "code": "BK1473",
-      "name": "园林工程",
-      "pct": 1.34,
-      "netflow": -3623445.0,
-      "up": 5,
-      "down": 5,
-      "netrate": -0.56
-    },
-    {
-      "code": "BK1340",
-      "name": "印制电路板",
-      "pct": 1.28,
-      "netflow": 598291840.0,
-      "up": 39,
-      "down": 7,
-      "netrate": 1.87
-    },
-    {
-      "code": "BK1501",
-      "name": "动物保健Ⅲ",
-      "pct": 1.28,
-      "netflow": 30233118.0,
-      "up": 6,
-      "down": 4,
-      "netrate": 4.77
-    },
-    {
-      "code": "BK1254",
-      "name": "动物保健Ⅱ",
-      "pct": 1.28,
-      "netflow": 30233118.0,
-      "up": 6,
-      "down": 4,
-      "netrate": 4.77
-    },
-    {
-      "code": "BK1572",
-      "name": "油气及炼化工程",
-      "pct": 1.24,
-      "netflow": -29516439.0,
-      "up": 4,
-      "down": 1,
-      "netrate": -3.99
-    },
-    {
-      "code": "BK1367",
-      "name": "板材",
-      "pct": 1.22,
-      "netflow": 22090544.0,
-      "up": 15,
-      "down": 2,
-      "netrate": 0.74
-    },
-    {
-      "code": "BK1313",
-      "name": "风电零部件",
-      "pct": 1.21,
-      "netflow": 237657999.0,
-      "up": 20,
-      "down": 6,
-      "netrate": 7.84
-    },
-    {
-      "code": "BK1376",
-      "name": "核力发电",
-      "pct": 1.2,
-      "netflow": 66755664.0,
-      "up": 3,
-      "down": 0,
-      "netrate": 3.81
-    },
-    {
-      "code": "BK0450",
-      "name": "航运港口",
-      "pct": 1.19,
-      "netflow": -86384896.0,
-      "up": 26,
-      "down": 9,
-      "netrate": -0.94
-    },
-    {
-      "code": "BK1420",
-      "name": "其他化学原料",
-      "pct": 1.18,
-      "netflow": 97219833.0,
-      "up": 11,
-      "down": 6,
-      "netrate": 5.92
-    },
-    {
-      "code": "BK1461",
-      "name": "玻璃制造",
-      "pct": 1.16,
-      "netflow": -39057290.0,
-      "up": 6,
-      "down": 0,
-      "netrate": -3.21
-    },
-    {
-      "code": "BK1499",
-      "name": "医美服务",
-      "pct": 1.1,
-      "netflow": -10542039.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -6.1
-    },
-    {
-      "code": "BK1032",
-      "name": "风电设备",
-      "pct": 1.1,
-      "netflow": 240867513.0,
-      "up": 24,
-      "down": 7,
-      "netrate": 6.19
-    },
-    {
-      "code": "BK1439",
-      "name": "膜材料",
-      "pct": 1.09,
-      "netflow": 119130217.0,
-      "up": 11,
-      "down": 8,
-      "netrate": 3.32
-    },
-    {
-      "code": "BK1226",
-      "name": "普钢",
-      "pct": 1.06,
-      "netflow": 9277344.0,
-      "up": 20,
-      "down": 3,
-      "netrate": 0.29
-    },
-    {
-      "code": "BK0459",
-      "name": "元件",
-      "pct": 1.04,
-      "netflow": 740792896.0,
-      "up": 48,
-      "down": 16,
-      "netrate": 1.95
-    },
-    {
-      "code": "BK1556",
-      "name": "教育运营及其他",
-      "pct": 1.04,
-      "netflow": -7021461.0,
-      "up": 1,
-      "down": 0,
-      "netrate": -6.89
-    },
-    {
-      "code": "BK1033",
-      "name": "电池",
-      "pct": 1.03,
-      "netflow": 1494075488.0,
-      "up": 66,
-      "down": 41,
-      "netrate": 3.28
-    },
-    {
-      "code": "BK1379",
-      "name": "热力服务",
-      "pct": 0.95,
-      "netflow": 63274578.0,
-      "up": 12,
-      "down": 5,
-      "netrate": 4.23
-    },
-    {
-      "code": "BK1591",
-      "name": "通信网络设备及器件",
-      "pct": 0.93,
-      "netflow": 892138496.0,
-      "up": 26,
-      "down": 12,
-      "netrate": 2.07
-    },
-    {
-      "code": "BK0448",
-      "name": "通信设备",
-      "pct": 0.93,
-      "netflow": 2120918016.0,
-      "up": 47,
-      "down": 46,
-      "netrate": 3.01
-    },
-    {
-      "code": "BK1368",
-      "name": "钢铁管材",
-      "pct": 0.92,
-      "netflow": -11143421.0,
-      "up": 3,
-      "down": 0,
-      "netrate": -8.07
-    },
-    {
-      "code": "BK1597",
-      "name": "血液制品",
-      "pct": 0.89,
-      "netflow": -8630237.0,
-      "up": 5,
-      "down": 2,
-      "netrate": -1.72
-    },
-    {
-      "code": "BK1360",
-      "name": "金融信息服务",
-      "pct": 0.88,
-      "netflow": -48871411.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -4.57
-    },
-    {
-      "code": "BK1316",
-      "name": "光伏辅材",
-      "pct": 0.88,
-      "netflow": -7458207.0,
-      "up": 14,
-      "down": 4,
-      "netrate": -0.54
-    },
-    {
-      "code": "BK1495",
-      "name": "生活用纸",
-      "pct": 0.87,
-      "netflow": 241379100.0,
-      "up": 4,
-      "down": 4,
-      "netrate": 19.07
-    },
-    {
-      "code": "BK1383",
-      "name": "航海装备Ⅲ",
-      "pct": 0.87,
-      "netflow": 158510288.0,
-      "up": 8,
-      "down": 2,
-      "netrate": 4.67
-    },
-    {
-      "code": "BK1230",
-      "name": "航海装备Ⅱ",
-      "pct": 0.87,
-      "netflow": 158510288.0,
-      "up": 8,
-      "down": 2,
-      "netrate": 4.67
-    },
-    {
-      "code": "BK1516",
-      "name": "其他种植业",
-      "pct": 0.87,
-      "netflow": -1046716.0,
-      "up": 5,
-      "down": 0,
-      "netrate": -0.2
-    },
-    {
-      "code": "BK1411",
-      "name": "非金属材料Ⅲ",
-      "pct": 0.86,
-      "netflow": 24916744.0,
-      "up": 9,
-      "down": 6,
-      "netrate": 1.27
-    },
-    {
-      "code": "BK1020",
-      "name": "非金属材料Ⅱ",
-      "pct": 0.86,
-      "netflow": 24916744.0,
-      "up": 9,
-      "down": 6,
-      "netrate": 1.27
-    },
-    {
-      "code": "BK0479",
-      "name": "钢铁",
-      "pct": 0.85,
-      "netflow": -3578000.0,
-      "up": 34,
-      "down": 10,
-      "netrate": -0.07
-    },
-    {
-      "code": "BK1303",
-      "name": "锂电池",
-      "pct": 0.84,
-      "netflow": 796445872.0,
-      "up": 19,
-      "down": 14,
-      "netrate": 3.79
-    },
-    {
-      "code": "BK1353",
-      "name": "家纺",
-      "pct": 0.84,
-      "netflow": -487263.0,
-      "up": 5,
-      "down": 2,
-      "netrate": -0.12
-    },
-    {
-      "code": "BK1373",
-      "name": "电能综合服务",
-      "pct": 0.84,
-      "netflow": 20042135.0,
-      "up": 11,
-      "down": 1,
-      "netrate": 1.72
-    },
-    {
-      "code": "BK1482",
-      "name": "航运",
-      "pct": 0.81,
-      "netflow": -52422768.0,
-      "up": 13,
-      "down": 6,
-      "netrate": -0.95
-    },
-    {
-      "code": "BK1370",
-      "name": "特钢Ⅲ",
-      "pct": 0.79,
-      "netflow": -14429224.0,
-      "up": 9,
-      "down": 3,
-      "netrate": -1.64
-    },
-    {
-      "code": "BK1227",
-      "name": "特钢Ⅱ",
-      "pct": 0.79,
-      "netflow": -14429224.0,
-      "up": 9,
-      "down": 3,
-      "netrate": -1.64
-    },
-    {
-      "code": "BK0428",
-      "name": "电力",
-      "pct": 0.78,
-      "netflow": -18566160.0,
-      "up": 83,
-      "down": 21,
-      "netrate": -0.1
-    },
-    {
-      "code": "BK1476",
-      "name": "化学工程",
-      "pct": 0.78,
-      "netflow": -15494917.0,
-      "up": 4,
-      "down": 2,
-      "netrate": -2.82
-    },
-    {
-      "code": "BK1485",
-      "name": "铁路运输",
-      "pct": 0.77,
-      "netflow": 102132658.0,
-      "up": 6,
-      "down": 0,
-      "netrate": 5.55
-    },
-    {
-      "code": "BK1372",
-      "name": "冶钢辅料",
-      "pct": 0.77,
-      "netflow": 3169031.0,
-      "up": 3,
-      "down": 1,
-      "netrate": 0.93
-    },
-    {
-      "code": "BK1374",
-      "name": "风力发电",
-      "pct": 0.76,
-      "netflow": 19296190.0,
-      "up": 11,
-      "down": 3,
-      "netrate": 0.94
-    },
-    {
-      "code": "BK1332",
-      "name": "电子化学品Ⅲ",
-      "pct": 0.75,
-      "netflow": 95272448.0,
-      "up": 24,
-      "down": 18,
-      "netrate": 0.72
-    },
-    {
-      "code": "BK1039",
-      "name": "电子化学品Ⅱ",
-      "pct": 0.75,
-      "netflow": 95272448.0,
-      "up": 24,
-      "down": 18,
-      "netrate": 0.72
-    },
-    {
-      "code": "BK1359",
-      "name": "金融控股",
-      "pct": 0.72,
-      "netflow": 81750975.0,
-      "up": 3,
-      "down": 5,
-      "netrate": 6.67
-    },
-    {
-      "code": "BK1275",
-      "name": "油服工程",
-      "pct": 0.7,
-      "netflow": -23894093.0,
-      "up": 7,
-      "down": 3,
-      "netrate": -2.01
-    },
-    {
-      "code": "BK1375",
-      "name": "光伏发电",
-      "pct": 0.69,
-      "netflow": -44370180.0,
-      "up": 11,
-      "down": 2,
-      "netrate": -2.85
-    },
-    {
-      "code": "BK1396",
-      "name": "金属制品",
-      "pct": 0.66,
-      "netflow": 5138032.0,
-      "up": 35,
-      "down": 35,
-      "netrate": 0.03
-    },
-    {
-      "code": "BK1326",
-      "name": "半导体设备",
-      "pct": 0.66,
-      "netflow": -53667680.0,
-      "up": 17,
-      "down": 11,
-      "netrate": -0.2
-    },
-    {
-      "code": "BK1314",
-      "name": "风电整机",
-      "pct": 0.61,
-      "netflow": 3209538.0,
-      "up": 4,
-      "down": 1,
-      "netrate": 0.37
-    },
-    {
-      "code": "BK1315",
-      "name": "光伏电池组件",
-      "pct": 0.6,
-      "netflow": 99117327.0,
-      "up": 15,
-      "down": 6,
-      "netrate": 2.87
-    },
-    {
-      "code": "BK1320",
-      "name": "逆变器",
-      "pct": 0.6,
-      "netflow": -83351123.0,
-      "up": 8,
-      "down": 2,
-      "netrate": -2.71
-    },
-    {
-      "code": "BK1490",
-      "name": "原材料供应链服务",
-      "pct": 0.59,
-      "netflow": 16259689.0,
-      "up": 8,
-      "down": 3,
-      "netrate": 2.16
-    },
-    {
-      "code": "BK1483",
-      "name": "高速公路",
-      "pct": 0.58,
-      "netflow": -13031505.0,
-      "up": 15,
-      "down": 6,
-      "netrate": -0.76
-    },
-    {
-      "code": "BK1403",
-      "name": "能源及重型设备",
-      "pct": 0.56,
-      "netflow": 163428849.0,
-      "up": 31,
-      "down": 28,
-      "netrate": 2.91
-    },
-    {
-      "code": "BK1414",
-      "name": "锦纶",
-      "pct": 0.53,
-      "netflow": 5949886.0,
-      "up": 3,
-      "down": 2,
-      "netrate": 4.01
-    },
-    {
-      "code": "BK1382",
-      "name": "地面兵装Ⅲ",
-      "pct": 0.53,
-      "netflow": -47064901.0,
-      "up": 8,
-      "down": 4,
-      "netrate": -3.34
-    },
-    {
-      "code": "BK1229",
-      "name": "地面兵装Ⅱ",
-      "pct": 0.53,
-      "netflow": -47064901.0,
-      "up": 8,
-      "down": 4,
-      "netrate": -3.34
-    },
-    {
-      "code": "BK1504",
-      "name": "粮油加工",
-      "pct": 0.53,
-      "netflow": 22364919.0,
-      "up": 6,
-      "down": 2,
-      "netrate": 2.34
-    },
-    {
-      "code": "BK1619",
-      "name": "其他金属新材料",
-      "pct": 0.51,
-      "netflow": 26667057.0,
-      "up": 10,
-      "down": 9,
-      "netrate": 1.11
-    },
-    {
-      "code": "BK1489",
-      "name": "快递",
-      "pct": 0.48,
-      "netflow": 56970870.0,
-      "up": 2,
-      "down": 1,
-      "netrate": 4.27
-    },
-    {
-      "code": "BK1545",
-      "name": "特种纸",
-      "pct": 0.47,
-      "netflow": -108159364.0,
-      "up": 5,
-      "down": 8,
-      "netrate": -5.14
-    },
-    {
-      "code": "BK1339",
-      "name": "被动元件",
-      "pct": 0.46,
-      "netflow": 142500992.0,
-      "up": 9,
-      "down": 9,
-      "netrate": 2.33
-    },
-    {
-      "code": "BK1312",
-      "name": "线缆部件及其他",
-      "pct": 0.45,
-      "netflow": -17274170.0,
-      "up": 23,
-      "down": 14,
-      "netrate": -0.36
-    },
-    {
-      "code": "BK1419",
-      "name": "煤化工",
-      "pct": 0.45,
-      "netflow": 14477200.0,
-      "up": 7,
-      "down": 3,
-      "netrate": 0.89
-    },
-    {
-      "code": "BK1031",
-      "name": "光伏设备",
-      "pct": 0.43,
-      "netflow": -3023120.0,
-      "up": 45,
-      "down": 20,
-      "netrate": -0.03
-    },
-    {
-      "code": "BK0427",
-      "name": "公用事业",
-      "pct": 0.42,
-      "netflow": -148108864.0,
-      "up": 93,
-      "down": 38,
-      "netrate": -0.71
-    },
-    {
-      "code": "BK1377",
-      "name": "火力发电",
-      "pct": 0.42,
-      "netflow": -183686928.0,
-      "up": 25,
-      "down": 7,
-      "netrate": -2.99
-    },
-    {
-      "code": "BK1228",
-      "name": "冶钢原料",
-      "pct": 0.41,
-      "netflow": 1573875.0,
-      "up": 5,
-      "down": 4,
-      "netrate": 0.18
-    },
-    {
-      "code": "BK1569",
-      "name": "炼油化工",
-      "pct": 0.4,
-      "netflow": 101043941.0,
-      "up": 8,
-      "down": 1,
-      "netrate": 3.48
-    },
-    {
-      "code": "BK1494",
-      "name": "焦煤",
-      "pct": 0.4,
-      "netflow": -82929264.0,
-      "up": 6,
-      "down": 3,
-      "netrate": -4.95
-    },
-    {
-      "code": "BK1409",
-      "name": "激光设备",
-      "pct": 0.39,
-      "netflow": 213712096.0,
-      "up": 8,
-      "down": 4,
-      "netrate": 4.27
-    },
-    {
-      "code": "BK1448",
-      "name": "横向通用软件",
-      "pct": 0.38,
-      "netflow": -490602752.0,
-      "up": 17,
-      "down": 24,
-      "netrate": -1.48
-    },
-    {
-      "code": "BK1610",
-      "name": "股份制银行Ⅲ",
-      "pct": 0.36,
-      "netflow": -313972304.0,
-      "up": 7,
-      "down": 1,
-      "netrate": -3.59
-    },
-    {
-      "code": "BK1537",
-      "name": "成品家居",
-      "pct": 0.35,
-      "netflow": 6700167.0,
-      "up": 7,
-      "down": 11,
-      "netrate": 0.75
-    },
-    {
-      "code": "BK0421",
-      "name": "铁路公路",
-      "pct": 0.35,
-      "netflow": 92606800.0,
-      "up": 25,
-      "down": 9,
-      "netrate": 2.32
-    },
-    {
-      "code": "BK1200",
-      "name": "电力设备",
-      "pct": 0.34,
-      "netflow": 1409712384.0,
-      "up": 217,
-      "down": 175,
-      "netrate": 1.65
-    },
-    {
-      "code": "BK1341",
-      "name": "房产租赁经纪",
-      "pct": 0.32,
-      "netflow": -1138111.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -0.16
-    },
-    {
-      "code": "BK1369",
-      "name": "长材",
-      "pct": 0.3,
-      "netflow": -1669785.0,
-      "up": 2,
-      "down": 1,
-      "netrate": -1.92
-    },
-    {
-      "code": "BK1215",
-      "name": "通信",
-      "pct": 0.3,
-      "netflow": 1837760000.0,
-      "up": 56,
-      "down": 78,
-      "netrate": 2.29
-    },
-    {
-      "code": "BK1510",
-      "name": "其他养殖",
-      "pct": 0.3,
-      "netflow": -8289751.0,
-      "up": 2,
-      "down": 1,
-      "netrate": -6.08
-    },
-    {
-      "code": "BK1019",
-      "name": "化学原料",
-      "pct": 0.3,
-      "netflow": 16014256.0,
-      "up": 31,
-      "down": 28,
-      "netrate": 0.23
-    },
-    {
-      "code": "BK1541",
-      "name": "卫浴制品",
-      "pct": 0.3,
-      "netflow": -28270720.0,
-      "up": 3,
-      "down": 4,
-      "netrate": -4.25
-    },
-    {
-      "code": "BK1609",
-      "name": "城商行Ⅲ",
-      "pct": 0.28,
-      "netflow": 183851280.0,
-      "up": 9,
-      "down": 5,
-      "netrate": 2.64
-    },
-    {
-      "code": "BK1563",
-      "name": "自然景区",
-      "pct": 0.28,
-      "netflow": -186689856.0,
-      "up": 5,
-      "down": 6,
-      "netrate": -5.68
-    },
-    {
-      "code": "BK1288",
-      "name": "金属新材料",
-      "pct": 0.27,
-      "netflow": -34136032.0,
-      "up": 18,
-      "down": 16,
-      "netrate": -0.36
-    },
-    {
-      "code": "BK1435",
-      "name": "磷肥及磷化工",
-      "pct": 0.26,
-      "netflow": -88814153.0,
-      "up": 7,
-      "down": 2,
-      "netrate": -5.78
-    },
-    {
-      "code": "BK1573",
-      "name": "油田服务",
-      "pct": 0.25,
-      "netflow": 5622346.0,
-      "up": 3,
-      "down": 2,
-      "netrate": 1.25
-    },
-    {
-      "code": "BK1350",
-      "name": "其他纺织",
-      "pct": 0.24,
-      "netflow": 14907034.0,
-      "up": 8,
-      "down": 7,
-      "netrate": 1.96
-    },
-    {
-      "code": "BK1309",
-      "name": "电网自动化设备",
-      "pct": 0.24,
-      "netflow": 61975722.0,
-      "up": 15,
-      "down": 12,
-      "netrate": 1.94
-    },
-    {
-      "code": "BK1567",
-      "name": "其他专业服务",
-      "pct": 0.24,
-      "netflow": 13573956.0,
-      "up": 3,
-      "down": 4,
-      "netrate": 2.19
-    },
-    {
-      "code": "BK1438",
-      "name": "合成树脂",
-      "pct": 0.23,
-      "netflow": 132356784.0,
-      "up": 8,
-      "down": 5,
-      "netrate": 5.62
-    },
-    {
-      "code": "BK1418",
-      "name": "氯碱",
-      "pct": 0.22,
-      "netflow": -50376880.0,
-      "up": 5,
-      "down": 6,
-      "netrate": -3.31
-    },
-    {
-      "code": "BK1208",
-      "name": "建筑材料",
-      "pct": 0.22,
-      "netflow": 305520864.0,
-      "up": 42,
-      "down": 32,
-      "netrate": 3.06
-    },
-    {
-      "code": "BK1533",
-      "name": "塑料包装",
-      "pct": 0.21,
-      "netflow": -11477063.0,
-      "up": 5,
-      "down": 3,
-      "netrate": -2.1
-    },
-    {
-      "code": "BK1574",
-      "name": "油气开采Ⅲ",
-      "pct": 0.2,
-      "netflow": -11965121.0,
-      "up": 6,
-      "down": 3,
-      "netrate": -0.82
-    },
-    {
-      "code": "BK1276",
-      "name": "油气开采Ⅱ",
-      "pct": 0.2,
-      "netflow": -11965121.0,
-      "up": 6,
-      "down": 3,
-      "netrate": -0.82
-    },
-    {
-      "code": "BK1210",
-      "name": "交通运输",
-      "pct": 0.2,
-      "netflow": -6417376.0,
-      "up": 75,
-      "down": 50,
-      "netrate": -0.03
-    },
-    {
-      "code": "BK1571",
-      "name": "油品石化贸易",
-      "pct": 0.2,
-      "netflow": 4488038.0,
-      "up": 2,
-      "down": 4,
-      "netrate": 2.39
-    },
-    {
-      "code": "BK1536",
-      "name": "综合包装",
-      "pct": 0.18,
-      "netflow": 7630274.0,
-      "up": 4,
-      "down": 3,
-      "netrate": 1.05
-    },
-    {
-      "code": "BK1554",
-      "name": "商业物业经营",
-      "pct": 0.18,
-      "netflow": -37415548.0,
-      "up": 11,
-      "down": 10,
-      "netrate": -2.18
-    },
-    {
-      "code": "BK1371",
-      "name": "铁矿石",
-      "pct": 0.17,
-      "netflow": -1595155.0,
-      "up": 2,
-      "down": 3,
-      "netrate": -0.3
-    },
-    {
-      "code": "BK1204",
-      "name": "国防军工",
-      "pct": 0.14,
-      "netflow": -164343616.0,
-      "up": 72,
-      "down": 68,
-      "netrate": -0.59
-    },
-    {
-      "code": "BK1283",
-      "name": "银行",
-      "pct": 0.14,
-      "netflow": -476363904.0,
-      "up": 21,
-      "down": 17,
-      "netrate": -1.81
-    },
-    {
-      "code": "BK0475",
-      "name": "银行Ⅱ",
-      "pct": 0.14,
-      "netflow": -476363904.0,
-      "up": 21,
-      "down": 17,
-      "netrate": -1.81
-    },
-    {
-      "code": "BK1248",
-      "name": "专业工程",
-      "pct": 0.13,
-      "netflow": 9940292.0,
-      "up": 15,
-      "down": 15,
-      "netrate": 0.33
-    },
-    {
-      "code": "BK1251",
-      "name": "个护用品",
-      "pct": 0.13,
-      "netflow": 243008032.0,
-      "up": 5,
-      "down": 8,
-      "netrate": 16.93
-    },
-    {
-      "code": "BK1289",
-      "name": "大众出版",
-      "pct": 0.13,
-      "netflow": -16104010.0,
-      "up": 9,
-      "down": 9,
-      "netrate": -0.85
-    },
-    {
-      "code": "BK1363",
-      "name": "信托",
-      "pct": 0.13,
-      "netflow": -2248676.0,
-      "up": 2,
-      "down": 1,
-      "netrate": -1.05
-    },
-    {
-      "code": "BK1250",
-      "name": "煤炭开采",
-      "pct": 0.13,
-      "netflow": -318848704.0,
-      "up": 16,
-      "down": 10,
-      "netrate": -4.78
-    },
-    {
-      "code": "BK0910",
-      "name": "专用设备",
-      "pct": 0.11,
-      "netflow": 134328400.0,
-      "up": 87,
-      "down": 118,
-      "netrate": 0.63
-    },
-    {
-      "code": "BK0457",
-      "name": "电网设备",
-      "pct": 0.11,
-      "netflow": -55078288.0,
-      "up": 68,
-      "down": 63,
-      "netrate": -0.36
-    },
-    {
-      "code": "BK1432",
-      "name": "氮肥",
-      "pct": 0.1,
-      "netflow": -28231511.0,
-      "up": 3,
-      "down": 2,
-      "netrate": -4.23
-    },
-    {
-      "code": "BK1475",
-      "name": "国际工程",
-      "pct": 0.1,
-      "netflow": -9690250.0,
-      "up": 2,
-      "down": 2,
-      "netrate": -3.67
-    },
-    {
-      "code": "BK1218",
-      "name": "出版",
-      "pct": 0.09,
-      "netflow": -23425483.0,
-      "up": 14,
-      "down": 14,
-      "netrate": -0.78
-    },
-    {
-      "code": "BK1625",
-      "name": "钨",
-      "pct": 0.09,
-      "netflow": 49436896.0,
-      "up": 3,
-      "down": 1,
-      "netrate": 1.48
-    },
-    {
-      "code": "BK1474",
-      "name": "钢结构",
-      "pct": 0.08,
-      "netflow": 16970382.0,
-      "up": 3,
-      "down": 6,
-      "netrate": 3.87
-    },
-    {
-      "code": "BK1348",
-      "name": "辅料",
-      "pct": 0.07,
-      "netflow": 10436710.0,
-      "up": 2,
-      "down": 2,
-      "netrate": 3.82
-    },
-    {
-      "code": "BK1267",
-      "name": "造纸",
-      "pct": 0.07,
-      "netflow": -135364055.0,
-      "up": 7,
-      "down": 18,
-      "netrate": -4.64
-    },
-    {
-      "code": "BK1393",
-      "name": "工程机械整机",
-      "pct": 0.06,
-      "netflow": -257011696.0,
-      "up": 12,
-      "down": 11,
-      "netrate": -5.2
-    },
-    {
-      "code": "BK1451",
-      "name": "厨房电器",
-      "pct": 0.06,
-      "netflow": -2358734.0,
-      "up": 3,
-      "down": 3,
-      "netrate": -0.94
-    },
-    {
-      "code": "BK1391",
-      "name": "综合环境治理",
-      "pct": 0.05,
-      "netflow": 139442732.0,
-      "up": 10,
-      "down": 10,
-      "netrate": 7.64
-    },
-    {
-      "code": "BK0476",
-      "name": "装修建材",
-      "pct": 0.04,
-      "netflow": 7863684.0,
-      "up": 18,
-      "down": 21,
-      "netrate": 0.3
-    },
-    {
-      "code": "BK1431",
-      "name": "有机硅",
-      "pct": 0.03,
-      "netflow": 10516656.0,
-      "up": 5,
-      "down": 5,
-      "netrate": 1.38
-    },
-    {
-      "code": "BK1442",
-      "name": "炭黑",
-      "pct": 0.02,
-      "netflow": 40813.0,
-      "up": 4,
-      "down": 2,
-      "netrate": 0.02
-    },
-    {
-      "code": "BK1308",
-      "name": "电工仪器仪表",
-      "pct": 0.02,
-      "netflow": 10716378.0,
-      "up": 7,
-      "down": 7,
-      "netrate": 1.39
-    },
-    {
-      "code": "BK1290",
-      "name": "教育出版",
-      "pct": 0.01,
-      "netflow": -7321483.0,
-      "up": 5,
-      "down": 5,
-      "netrate": -0.65
-    },
-    {
-      "code": "BK1424",
-      "name": "氟化工",
-      "pct": 0.01,
-      "netflow": 33115242.0,
-      "up": 5,
-      "down": 5,
-      "netrate": 1.5
-    },
-    {
-      "code": "BK1467",
-      "name": "耐火材料",
-      "pct": 0.01,
-      "netflow": -3339241.0,
-      "up": 4,
-      "down": 5,
-      "netrate": -1.62
-    },
-    {
-      "code": "BK1423",
-      "name": "纺织化学制品",
-      "pct": 0.01,
-      "netflow": -33140934.0,
-      "up": 4,
-      "down": 8,
-      "netrate": -2.62
-    },
-    {
-      "code": "BK1521",
-      "name": "摩托车",
-      "pct": 0.0,
-      "netflow": 8818907.0,
-      "up": 3,
-      "down": 5,
-      "netrate": 0.57
-    },
-    {
-      "code": "BK1466",
-      "name": "管材",
-      "pct": -0.01,
-      "netflow": 2875333.0,
-      "up": 4,
-      "down": 3,
-      "netrate": 1.07
-    },
-    {
-      "code": "BK1478",
-      "name": "装修装饰Ⅲ",
-      "pct": -0.03,
-      "netflow": -14590558.0,
-      "up": 9,
-      "down": 12,
-      "netrate": -0.73
-    },
-    {
-      "code": "BK0725",
-      "name": "装修装饰Ⅱ",
-      "pct": -0.03,
-      "netflow": -14590558.0,
-      "up": 9,
-      "down": 12,
-      "netrate": -0.73
-    },
-    {
-      "code": "BK1256",
-      "name": "农产品加工",
-      "pct": -0.03,
-      "netflow": -414673661.0,
-      "up": 15,
-      "down": 9,
-      "netrate": -8.03
-    },
-    {
-      "code": "BK1394",
-      "name": "轨交设备Ⅲ",
-      "pct": -0.03,
-      "netflow": 817771.0,
-      "up": 11,
-      "down": 18,
-      "netrate": 0.03
-    },
-    {
-      "code": "BK1236",
-      "name": "轨交设备Ⅱ",
-      "pct": -0.03,
-      "netflow": 817771.0,
-      "up": 11,
-      "down": 18,
-      "netrate": 0.03
-    },
-    {
-      "code": "BK1349",
-      "name": "棉纺",
-      "pct": -0.04,
-      "netflow": -6310605.0,
-      "up": 3,
-      "down": 4,
-      "netrate": -1.9
-    },
-    {
-      "code": "BK1366",
-      "name": "证券Ⅲ",
-      "pct": -0.04,
-      "netflow": -708638944.0,
-      "up": 29,
-      "down": 16,
-      "netrate": -4.92
-    },
-    {
-      "code": "BK0473",
-      "name": "证券Ⅱ",
-      "pct": -0.04,
-      "netflow": -708638944.0,
-      "up": 29,
-      "down": 16,
-      "netrate": -4.92
-    },
-    {
-      "code": "BK1618",
-      "name": "磁性材料",
-      "pct": -0.04,
-      "netflow": -60803088.0,
-      "up": 8,
-      "down": 7,
-      "netrate": -0.87
-    },
-    {
-      "code": "BK1612",
-      "name": "农商行Ⅲ",
-      "pct": -0.04,
-      "netflow": 47449466.0,
-      "up": 3,
-      "down": 7,
-      "netrate": 2.55
-    },
-    {
-      "code": "BK1493",
-      "name": "动力煤",
-      "pct": -0.05,
-      "netflow": -235919441.0,
-      "up": 10,
-      "down": 7,
-      "netrate": -4.72
-    },
-    {
-      "code": "BK1427",
-      "name": "民爆制品",
-      "pct": -0.05,
-      "netflow": 2454322.0,
-      "up": 4,
-      "down": 8,
-      "netrate": 0.21
-    },
-    {
-      "code": "BK1327",
-      "name": "分立器件",
-      "pct": -0.07,
-      "netflow": -73732400.0,
-      "up": 6,
-      "down": 12,
-      "netrate": -0.91
-    },
-    {
-      "code": "BK1441",
-      "name": "其他橡胶制品",
-      "pct": -0.07,
-      "netflow": 9689910.0,
-      "up": 5,
-      "down": 7,
-      "netrate": 1.12
-    },
-    {
-      "code": "BK1027",
-      "name": "小金属",
-      "pct": -0.08,
-      "netflow": 560256.0,
-      "up": 12,
-      "down": 15,
-      "netrate": 0.0
-    },
-    {
-      "code": "BK1468",
-      "name": "其他建材Ⅲ",
-      "pct": -0.08,
-      "netflow": 6572067.0,
-      "up": 9,
-      "down": 10,
-      "netrate": 0.37
-    },
-    {
-      "code": "BK0437",
-      "name": "煤炭",
-      "pct": -0.1,
-      "netflow": -355031360.0,
-      "up": 18,
-      "down": 14,
-      "netrate": -4.95
-    },
-    {
-      "code": "BK1209",
-      "name": "建筑装饰",
-      "pct": -0.1,
-      "netflow": 95808448.0,
-      "up": 64,
-      "down": 70,
-      "netrate": 0.76
-    },
-    {
-      "code": "BK1224",
-      "name": "纺织制造",
-      "pct": -0.1,
-      "netflow": 19356148.0,
-      "up": 14,
-      "down": 16,
-      "netrate": 1.15
-    },
-    {
-      "code": "BK1477",
-      "name": "其他专业工程",
-      "pct": -0.1,
-      "netflow": 18155053.0,
-      "up": 6,
-      "down": 5,
-      "netrate": 1.04
-    },
-    {
-      "code": "BK0545",
-      "name": "通用设备",
-      "pct": -0.1,
-      "netflow": 271249792.0,
-      "up": 98,
-      "down": 150,
-      "netrate": 0.55
-    },
-    {
-      "code": "BK1018",
-      "name": "橡胶",
-      "pct": -0.12,
-      "netflow": -32621412.0,
-      "up": 10,
-      "down": 10,
-      "netrate": -1.5
-    },
-    {
-      "code": "BK1389",
-      "name": "固废治理",
-      "pct": -0.12,
-      "netflow": -44082968.0,
-      "up": 18,
-      "down": 15,
-      "netrate": -1.62
-    },
-    {
-      "code": "BK1310",
-      "name": "配电设备",
-      "pct": -0.13,
-      "netflow": -9031283.0,
-      "up": 11,
-      "down": 17,
-      "netrate": -0.47
-    },
-    {
-      "code": "BK1405",
-      "name": "其他专用设备",
-      "pct": -0.13,
-      "netflow": -122564544.0,
-      "up": 39,
-      "down": 57,
-      "netrate": -0.98
-    },
-    {
-      "code": "BK1205",
-      "name": "机械设备",
-      "pct": -0.14,
-      "netflow": 251498496.0,
-      "up": 241,
-      "down": 374,
-      "netrate": 0.24
-    },
-    {
-      "code": "BK1317",
-      "name": "光伏加工设备",
-      "pct": -0.14,
-      "netflow": -7903892.0,
-      "up": 5,
-      "down": 6,
-      "netrate": -0.39
-    },
-    {
-      "code": "BK1454",
-      "name": "其他黑色家电",
-      "pct": -0.15,
-      "netflow": 12439265.0,
-      "up": 2,
-      "down": 3,
-      "netrate": 2.13
-    },
-    {
-      "code": "BK1503",
-      "name": "果蔬加工",
-      "pct": -0.16,
-      "netflow": -5741571.0,
-      "up": 2,
-      "down": 2,
-      "netrate": -4.69
-    },
-    {
-      "code": "BK0739",
-      "name": "工程机械",
-      "pct": -0.16,
-      "netflow": -225455088.0,
-      "up": 16,
-      "down": 19,
-      "netrate": -3.4
-    },
-    {
-      "code": "BK1253",
-      "name": "医疗美容",
-      "pct": -0.16,
-      "netflow": -19427374.0,
-      "up": 2,
-      "down": 3,
-      "netrate": -3.6
-    },
-    {
-      "code": "BK1247",
-      "name": "基础建设",
-      "pct": -0.16,
-      "netflow": 84227216.0,
-      "up": 17,
-      "down": 17,
-      "netrate": 2.4
-    },
-    {
-      "code": "BK1345",
-      "name": "商业地产",
-      "pct": -0.16,
-      "netflow": -51343026.0,
-      "up": 4,
-      "down": 5,
-      "netrate": -5.87
-    },
-    {
-      "code": "BK1365",
-      "name": "租赁",
-      "pct": -0.17,
-      "netflow": -26658523.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -4.55
-    },
-    {
-      "code": "BK1579",
-      "name": "保健品",
-      "pct": -0.18,
-      "netflow": -11635047.0,
-      "up": 3,
-      "down": 6,
-      "netrate": -2.8
-    },
-    {
-      "code": "BK1623",
-      "name": "钼",
-      "pct": -0.18,
-      "netflow": 3642554.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 0.34
-    },
-    {
-      "code": "BK1550",
-      "name": "贸易Ⅲ",
-      "pct": -0.18,
-      "netflow": -3163746.0,
-      "up": 7,
-      "down": 5,
-      "netrate": -0.34
-    },
-    {
-      "code": "BK0484",
-      "name": "贸易Ⅱ",
-      "pct": -0.18,
-      "netflow": -3163746.0,
-      "up": 7,
-      "down": 5,
-      "netrate": -0.34
-    },
-    {
-      "code": "BK1422",
-      "name": "无机盐",
-      "pct": -0.19,
-      "netflow": 8820821.0,
-      "up": 4,
-      "down": 7,
-      "netrate": 0.7
-    },
-    {
-      "code": "BK1311",
-      "name": "输变电设备",
-      "pct": -0.21,
-      "netflow": -101464935.0,
-      "up": 12,
-      "down": 13,
-      "netrate": -2.19
-    },
-    {
-      "code": "BK1417",
-      "name": "纯碱",
-      "pct": -0.22,
-      "netflow": -11562569.0,
-      "up": 2,
-      "down": 2,
-      "netrate": -3.57
-    },
-    {
-      "code": "BK0454",
-      "name": "塑料",
-      "pct": -0.22,
-      "netflow": 162475456.0,
-      "up": 31,
-      "down": 46,
-      "netrate": 1.71
-    },
-    {
-      "code": "BK1235",
-      "name": "环境治理",
-      "pct": -0.23,
-      "netflow": 44186272.0,
-      "up": 45,
-      "down": 52,
-      "netrate": 0.55
-    },
-    {
-      "code": "BK1480",
-      "name": "机场",
-      "pct": -0.23,
-      "netflow": -23384265.0,
-      "up": 1,
-      "down": 3,
-      "netrate": -5.03
-    },
-    {
-      "code": "BK1240",
-      "name": "厨卫电器",
-      "pct": -0.24,
-      "netflow": -20040758.0,
-      "up": 4,
-      "down": 5,
-      "netrate": -3.9
-    },
-    {
-      "code": "BK1517",
-      "name": "食用菌",
-      "pct": -0.25,
-      "netflow": -265215.0,
-      "up": 2,
-      "down": 2,
-      "netrate": -0.25
-    },
-    {
-      "code": "BK1203",
-      "name": "非银金融",
-      "pct": -0.25,
-      "netflow": -809463312.0,
-      "up": 37,
-      "down": 38,
-      "netrate": -3.65
-    },
-    {
-      "code": "BK1608",
-      "name": "中药Ⅲ",
-      "pct": -0.26,
-      "netflow": 26945938.0,
-      "up": 20,
-      "down": 42,
-      "netrate": 0.48
-    },
-    {
-      "code": "BK1040",
-      "name": "中药Ⅱ",
-      "pct": -0.26,
-      "netflow": 26945938.0,
-      "up": 20,
-      "down": 42,
-      "netrate": 0.48
-    },
-    {
-      "code": "BK1582",
-      "name": "烘焙食品",
-      "pct": -0.27,
-      "netflow": -16636887.0,
-      "up": 4,
-      "down": 5,
-      "netrate": -2.6
-    },
-    {
-      "code": "BK1397",
-      "name": "磨具磨料",
-      "pct": -0.27,
-      "netflow": -62754001.0,
-      "up": 5,
-      "down": 7,
-      "netrate": -3.51
-    },
-    {
-      "code": "BK1450",
-      "name": "空调",
-      "pct": -0.28,
-      "netflow": -81667040.0,
-      "up": 1,
-      "down": 3,
-      "netrate": -2.17
-    },
-    {
-      "code": "BK1390",
-      "name": "水务及水治理",
-      "pct": -0.28,
-      "netflow": -46205193.0,
-      "up": 16,
-      "down": 23,
-      "netrate": -1.41
-    },
-    {
-      "code": "BK1549",
-      "name": "旅游零售Ⅲ",
-      "pct": -0.29,
-      "netflow": -51220013.0,
-      "up": 0,
-      "down": 1,
-      "netrate": -10.13
-    },
-    {
-      "code": "BK1269",
-      "name": "旅游零售Ⅱ",
-      "pct": -0.29,
-      "netflow": -51220013.0,
-      "up": 0,
-      "down": 1,
-      "netrate": -10.13
-    },
-    {
-      "code": "BK1611",
-      "name": "国有大型银行Ⅲ",
-      "pct": -0.3,
-      "netflow": -393692368.0,
-      "up": 2,
-      "down": 4,
-      "netrate": -4.53
-    },
-    {
-      "code": "BK1336",
-      "name": "其他电子Ⅲ",
-      "pct": -0.31,
-      "netflow": -136614325.0,
-      "up": 12,
-      "down": 20,
-      "netrate": -2.51
-    },
-    {
-      "code": "BK1223",
-      "name": "其他电子Ⅱ",
-      "pct": -0.31,
-      "netflow": -136614325.0,
-      "up": 12,
-      "down": 20,
-      "netrate": -2.51
-    },
-    {
-      "code": "BK1614",
-      "name": "铅锌",
-      "pct": -0.31,
-      "netflow": -49962076.0,
-      "up": 4,
-      "down": 7,
-      "netrate": -3.87
-    },
-    {
-      "code": "BK1593",
-      "name": "通信终端及配件",
-      "pct": -0.31,
-      "netflow": -517535856.0,
-      "up": 8,
-      "down": 19,
-      "netrate": -3.79
-    },
-    {
-      "code": "BK0728",
-      "name": "环保",
-      "pct": -0.31,
-      "netflow": 66468336.0,
-      "up": 58,
-      "down": 68,
-      "netrate": 0.66
-    },
-    {
-      "code": "BK1272",
-      "name": "旅游及景区",
-      "pct": -0.31,
-      "netflow": -234703728.0,
-      "up": 7,
-      "down": 18,
-      "netrate": -5.32
-    },
-    {
-      "code": "BK1206",
-      "name": "基础化工",
-      "pct": -0.32,
-      "netflow": -272384528.0,
-      "up": 177,
-      "down": 261,
-      "netrate": -0.57
-    },
-    {
-      "code": "BK1263",
-      "name": "摩托车及其他",
-      "pct": -0.32,
-      "netflow": 7030935.0,
-      "up": 7,
-      "down": 13,
-      "netrate": 0.3
-    },
-    {
-      "code": "BK0464",
-      "name": "石油石化",
-      "pct": -0.33,
-      "netflow": 37098608.0,
-      "up": 25,
-      "down": 22,
-      "netrate": 0.59
-    },
-    {
-      "code": "BK1323",
-      "name": "综合电力设备商",
-      "pct": -0.34,
-      "netflow": -46648675.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -9.37
-    },
-    {
-      "code": "BK1436",
-      "name": "农药",
-      "pct": -0.35,
-      "netflow": 89460462.0,
-      "up": 10,
-      "down": 22,
-      "netrate": 3.25
-    },
-    {
-      "code": "BK1296",
-      "name": "视频媒体",
-      "pct": -0.35,
-      "netflow": -72305837.0,
-      "up": 0,
-      "down": 1,
-      "netrate": -9.24
-    },
-    {
-      "code": "BK1241",
-      "name": "黑色家电",
-      "pct": -0.37,
-      "netflow": -17489498.0,
-      "up": 2,
-      "down": 6,
-      "netrate": -1.01
-    },
-    {
-      "code": "BK0433",
-      "name": "农林牧渔",
-      "pct": -0.37,
-      "netflow": -707907424.0,
-      "up": 47,
-      "down": 59,
-      "netrate": -3.98
-    },
-    {
-      "code": "BK1505",
-      "name": "其他农产品加工",
-      "pct": -0.37,
-      "netflow": -431297022.0,
-      "up": 7,
-      "down": 5,
-      "netrate": -10.56
-    },
-    {
-      "code": "BK1622",
-      "name": "镍",
-      "pct": -0.38,
-      "netflow": -61293440.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -6.41
-    },
-    {
-      "code": "BK1440",
-      "name": "其他塑料制品",
-      "pct": -0.38,
-      "netflow": -28215563.0,
-      "up": 10,
-      "down": 13,
-      "netrate": -1.54
-    },
-    {
-      "code": "BK0422",
-      "name": "物流",
-      "pct": -0.38,
-      "netflow": -11830075.0,
-      "up": 23,
-      "down": 20,
-      "netrate": -0.28
-    },
-    {
-      "code": "BK1430",
-      "name": "涂料油墨",
-      "pct": -0.38,
-      "netflow": -35846802.0,
-      "up": 6,
-      "down": 12,
-      "netrate": -3.23
-    },
-    {
-      "code": "BK1544",
-      "name": "大宗用纸",
-      "pct": -0.39,
-      "netflow": -27204696.0,
-      "up": 2,
-      "down": 10,
-      "netrate": -3.35
-    },
-    {
-      "code": "BK1035",
-      "name": "美容护理",
-      "pct": -0.39,
-      "netflow": 190810332.0,
-      "up": 10,
-      "down": 24,
-      "netrate": 6.96
-    },
-    {
-      "code": "BK1546",
-      "name": "电商服务",
-      "pct": -0.4,
-      "netflow": 16014001.0,
-      "up": 2,
-      "down": 6,
-      "netrate": 2.56
-    },
-    {
-      "code": "BK1426",
-      "name": "聚氨酯",
-      "pct": -0.42,
-      "netflow": 103976405.0,
-      "up": 4,
-      "down": 4,
-      "netrate": 7.51
-    },
-    {
-      "code": "BK1305",
-      "name": "燃料电池",
-      "pct": -0.43,
-      "netflow": 1267294.0,
-      "up": 0,
-      "down": 1,
-      "netrate": 3.73
-    },
-    {
-      "code": "BK1620",
-      "name": "钴",
-      "pct": -0.43,
-      "netflow": -8981711.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -5.0
-    },
-    {
-      "code": "BK1578",
-      "name": "其他酒类",
-      "pct": -0.44,
-      "netflow": -118042839.0,
-      "up": 3,
-      "down": 7,
-      "netrate": -12.2
-    },
-    {
-      "code": "BK1410",
-      "name": "其他自动化设备",
-      "pct": -0.45,
-      "netflow": -84019824.0,
-      "up": 12,
-      "down": 20,
-      "netrate": -1.8
-    },
-    {
-      "code": "BK1464",
-      "name": "水泥制造",
-      "pct": -0.46,
-      "netflow": -37891468.0,
-      "up": 9,
-      "down": 5,
-      "netrate": -2.62
-    },
-    {
-      "code": "BK1322",
-      "name": "其他电源设备Ⅲ",
-      "pct": -0.47,
-      "netflow": -72762711.0,
-      "up": 8,
-      "down": 20,
-      "netrate": -1.67
-    },
-    {
-      "code": "BK1530",
-      "name": "商用载货车",
-      "pct": -0.47,
-      "netflow": -187965324.0,
-      "up": 5,
-      "down": 3,
-      "netrate": -9.31
-    },
-    {
-      "code": "BK1034",
-      "name": "其他电源设备Ⅱ",
-      "pct": -0.49,
-      "netflow": -35287424.0,
-      "up": 10,
-      "down": 23,
-      "netrate": -0.68
-    },
-    {
-      "code": "BK1602",
-      "name": "诊断服务",
-      "pct": -0.5,
-      "netflow": -17379707.0,
-      "up": 1,
-      "down": 4,
-      "netrate": -1.98
-    },
-    {
-      "code": "BK0538",
-      "name": "化学制品",
-      "pct": -0.51,
-      "netflow": -158707584.0,
-      "up": 64,
-      "down": 115,
-      "netrate": -1.01
-    },
-    {
-      "code": "BK1015",
-      "name": "能源金属",
-      "pct": -0.51,
-      "netflow": -122432994.0,
-      "up": 3,
-      "down": 9,
-      "netrate": -3.07
-    },
-    {
-      "code": "BK1428",
-      "name": "其他化学制品",
-      "pct": -0.52,
-      "netflow": -140439983.0,
-      "up": 32,
-      "down": 46,
-      "netrate": -3.52
-    },
-    {
-      "code": "BK1566",
-      "name": "检测服务",
-      "pct": -0.52,
-      "netflow": -136371335.0,
-      "up": 8,
-      "down": 15,
-      "netrate": -7.07
-    },
-    {
-      "code": "BK1469",
-      "name": "涂料",
-      "pct": -0.52,
-      "netflow": 955538.0,
-      "up": 0,
-      "down": 2,
-      "netrate": 0.86
-    },
-    {
-      "code": "BK1201",
-      "name": "电子",
-      "pct": -0.52,
-      "netflow": -3796211968.0,
-      "up": 196,
-      "down": 319,
-      "netrate": -1.7
-    },
-    {
-      "code": "BK1624",
-      "name": "其他小金属",
-      "pct": -0.52,
-      "netflow": -133122980.0,
-      "up": 5,
-      "down": 11,
-      "netrate": -3.18
-    },
-    {
-      "code": "BK1471",
-      "name": "工程咨询服务Ⅲ",
-      "pct": -0.53,
-      "netflow": -37185593.0,
-      "up": 18,
-      "down": 23,
-      "netrate": -1.6
-    },
-    {
-      "code": "BK0726",
-      "name": "工程咨询服务Ⅱ",
-      "pct": -0.53,
-      "netflow": -37185593.0,
-      "up": 18,
-      "down": 23,
-      "netrate": -1.6
-    },
-    {
-      "code": "BK1522",
-      "name": "其他运输设备",
-      "pct": -0.53,
-      "netflow": -1787966.0,
-      "up": 4,
-      "down": 8,
-      "netrate": -0.22
-    },
-    {
-      "code": "BK1523",
-      "name": "汽车经销商",
-      "pct": -0.53,
-      "netflow": 2900175.0,
-      "up": 1,
-      "down": 3,
-      "netrate": 4.26
-    },
-    {
-      "code": "BK1599",
-      "name": "其他医疗服务",
-      "pct": -0.54,
-      "netflow": 15814536.0,
-      "up": 0,
-      "down": 4,
-      "netrate": 4.86
-    },
-    {
-      "code": "BK1404",
-      "name": "农用机械",
-      "pct": -0.55,
-      "netflow": -1902116.0,
-      "up": 3,
-      "down": 8,
-      "netrate": -0.63
-    },
-    {
-      "code": "BK1333",
-      "name": "LED",
-      "pct": -0.55,
-      "netflow": -37350529.0,
-      "up": 9,
-      "down": 21,
-      "netrate": -1.64
-    },
-    {
-      "code": "BK0731",
-      "name": "农化制品",
-      "pct": -0.55,
-      "netflow": -166209024.0,
-      "up": 23,
-      "down": 36,
-      "netrate": -1.94
-    },
-    {
-      "code": "BK1621",
-      "name": "锂",
-      "pct": -0.56,
-      "netflow": -52157841.0,
-      "up": 1,
-      "down": 7,
-      "netrate": -1.83
-    },
-    {
-      "code": "BK1392",
-      "name": "工程机械器件",
-      "pct": -0.56,
-      "netflow": 31556629.0,
-      "up": 4,
-      "down": 8,
-      "netrate": 1.86
-    },
-    {
-      "code": "BK1268",
-      "name": "互联网电商",
-      "pct": -0.56,
-      "netflow": -5623858.0,
-      "up": 4,
-      "down": 14,
-      "netrate": -0.29
-    },
-    {
-      "code": "BK1279",
-      "name": "非白酒",
-      "pct": -0.57,
-      "netflow": -133043204.0,
-      "up": 6,
-      "down": 11,
-      "netrate": -7.82
-    },
-    {
-      "code": "BK0738",
-      "name": "多元金融",
-      "pct": -0.58,
-      "netflow": 5119840.0,
-      "up": 7,
-      "down": 18,
-      "netrate": 0.14
-    },
-    {
-      "code": "BK1213",
-      "name": "商贸零售",
-      "pct": -0.58,
-      "netflow": -257345664.0,
-      "up": 29,
-      "down": 69,
-      "netrate": -2.81
-    },
-    {
-      "code": "BK1398",
-      "name": "其他通用设备",
-      "pct": -0.58,
-      "netflow": 121428896.0,
-      "up": 22,
-      "down": 46,
-      "netrate": 1.64
-    },
-    {
-      "code": "BK1212",
-      "name": "轻工制造",
-      "pct": -0.59,
-      "netflow": -230487456.0,
-      "up": 51,
-      "down": 119,
-      "netrate": -1.71
-    },
-    {
-      "code": "BK1458",
-      "name": "个护小家电",
-      "pct": -0.59,
-      "netflow": -3372541.0,
-      "up": 1,
-      "down": 3,
-      "netrate": -2.9
-    },
-    {
-      "code": "BK0440",
-      "name": "家居用品",
-      "pct": -0.59,
-      "netflow": -10939206.0,
-      "up": 27,
-      "down": 52,
-      "netrate": -0.24
-    },
-    {
-      "code": "BK1598",
-      "name": "疫苗",
-      "pct": -0.59,
-      "netflow": -20124556.0,
-      "up": 1,
-      "down": 10,
-      "netrate": -2.19
-    },
-    {
-      "code": "BK1043",
-      "name": "专业服务",
-      "pct": -0.6,
-      "netflow": -141330435.0,
-      "up": 12,
-      "down": 25,
-      "netrate": -4.88
-    },
-    {
-      "code": "BK1484",
-      "name": "公交",
-      "pct": -0.6,
-      "netflow": 3505638.0,
-      "up": 4,
-      "down": 3,
-      "netrate": 0.81
-    },
-    {
-      "code": "BK1387",
-      "name": "环保设备Ⅲ",
-      "pct": -0.6,
-      "netflow": 22282051.0,
-      "up": 13,
-      "down": 16,
-      "netrate": 1.12
-    },
-    {
-      "code": "BK1234",
-      "name": "环保设备Ⅱ",
-      "pct": -0.6,
-      "netflow": 22282051.0,
-      "up": 13,
-      "down": 16,
-      "netrate": 1.12
-    },
-    {
-      "code": "BK1300",
-      "name": "院线",
-      "pct": -0.61,
-      "netflow": 50047827.0,
-      "up": 1,
-      "down": 4,
-      "netrate": 4.79
-    },
-    {
-      "code": "BK1281",
-      "name": "休闲食品",
-      "pct": -0.61,
-      "netflow": -53096835.0,
-      "up": 6,
-      "down": 16,
-      "netrate": -2.15
-    },
-    {
-      "code": "BK0482",
-      "name": "一般零售",
-      "pct": -0.62,
-      "netflow": -189559070.0,
-      "up": 16,
-      "down": 44,
-      "netrate": -3.52
-    },
-    {
-      "code": "BK1280",
-      "name": "食品加工",
-      "pct": -0.62,
-      "netflow": -117902884.0,
-      "up": 7,
-      "down": 20,
-      "netrate": -5.26
-    },
-    {
-      "code": "BK1542",
-      "name": "文化用品",
-      "pct": -0.62,
-      "netflow": -10210026.0,
-      "up": 1,
-      "down": 5,
-      "netrate": -3.09
-    },
-    {
-      "code": "BK1415",
-      "name": "其他化学纤维",
-      "pct": -0.63,
-      "netflow": 1990902.0,
-      "up": 4,
-      "down": 5,
-      "netrate": 0.44
-    },
-    {
-      "code": "BK1264",
-      "name": "商用车",
-      "pct": -0.64,
-      "netflow": -190633675.0,
-      "up": 6,
-      "down": 7,
-      "netrate": -6.85
-    },
-    {
-      "code": "BK1358",
-      "name": "保险Ⅲ",
-      "pct": -0.64,
-      "netflow": -105944144.0,
-      "up": 1,
-      "down": 4,
-      "netrate": -2.61
-    },
-    {
-      "code": "BK0474",
-      "name": "保险Ⅱ",
-      "pct": -0.64,
-      "netflow": -105944144.0,
-      "up": 1,
-      "down": 4,
-      "netrate": -2.61
-    },
-    {
-      "code": "BK1291",
-      "name": "电视广播Ⅲ",
-      "pct": -0.64,
-      "netflow": -28287911.0,
-      "up": 3,
-      "down": 10,
-      "netrate": -2.68
-    },
-    {
-      "code": "BK1219",
-      "name": "电视广播Ⅱ",
-      "pct": -0.64,
-      "netflow": -28287911.0,
-      "up": 3,
-      "down": 10,
-      "netrate": -2.68
-    },
-    {
-      "code": "BK1488",
-      "name": "跨境物流",
-      "pct": -0.64,
-      "netflow": -3482814.0,
-      "up": 7,
-      "down": 5,
-      "netrate": -0.54
-    },
-    {
-      "code": "BK1335",
-      "name": "面板",
-      "pct": -0.65,
-      "netflow": -127610096.0,
-      "up": 14,
-      "down": 24,
-      "netrate": -2.08
-    },
-    {
-      "code": "BK1583",
-      "name": "零食",
-      "pct": -0.65,
-      "netflow": -23999709.0,
-      "up": 2,
-      "down": 8,
-      "netrate": -1.4
-    },
-    {
-      "code": "BK1568",
-      "name": "人力资源服务",
-      "pct": -0.65,
-      "netflow": -3173082.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -2.75
-    },
-    {
-      "code": "BK1627",
-      "name": "综合Ⅲ",
-      "pct": -0.66,
-      "netflow": -2349309.0,
-      "up": 6,
-      "down": 13,
-      "netrate": -0.22
-    },
-    {
-      "code": "BK1217",
-      "name": "综合",
-      "pct": -0.66,
-      "netflow": -2349309.0,
-      "up": 6,
-      "down": 13,
-      "netrate": -0.22
-    },
-    {
-      "code": "BK0539",
-      "name": "综合Ⅱ",
-      "pct": -0.66,
-      "netflow": -2349309.0,
-      "up": 6,
-      "down": 13,
-      "netrate": -0.22
-    },
-    {
-      "code": "BK1038",
-      "name": "光学光电子",
-      "pct": -0.66,
-      "netflow": -472276480.0,
-      "up": 33,
-      "down": 61,
-      "netrate": -2.84
-    },
-    {
-      "code": "BK1044",
-      "name": "生物制品",
-      "pct": -0.67,
-      "netflow": -107764448.0,
-      "up": 11,
-      "down": 42,
-      "netrate": -1.7
-    },
-    {
-      "code": "BK1575",
-      "name": "白酒Ⅲ",
-      "pct": -0.68,
-      "netflow": -9145280.0,
-      "up": 6,
-      "down": 14,
-      "netrate": -0.09
-    },
-    {
-      "code": "BK1277",
-      "name": "白酒Ⅱ",
-      "pct": -0.68,
-      "netflow": -9145280.0,
-      "up": 6,
-      "down": 14,
-      "netrate": -0.09
-    },
-    {
-      "code": "BK1547",
-      "name": "跨境电商",
-      "pct": -0.68,
-      "netflow": -26414337.0,
-      "up": 2,
-      "down": 6,
-      "netrate": -2.21
-    },
-    {
-      "code": "BK1497",
-      "name": "化妆品制造及其他",
-      "pct": -0.68,
-      "netflow": -1163231.0,
-      "up": 3,
-      "down": 5,
-      "netrate": -0.71
-    },
-    {
-      "code": "BK1456",
-      "name": "其他家电Ⅲ",
-      "pct": -0.7,
-      "netflow": 3517634.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 3.35
-    },
-    {
-      "code": "BK1243",
-      "name": "其他家电Ⅱ",
-      "pct": -0.7,
-      "netflow": 3517634.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 3.35
-    },
-    {
-      "code": "BK1548",
-      "name": "综合电商",
-      "pct": -0.7,
-      "netflow": 4776481.0,
-      "up": 0,
-      "down": 2,
-      "netrate": 4.59
-    },
-    {
-      "code": "BK1265",
-      "name": "包装印刷",
-      "pct": -0.71,
-      "netflow": -71494768.0,
-      "up": 15,
-      "down": 31,
-      "netrate": -1.73
-    },
-    {
-      "code": "BK1378",
-      "name": "其他能源发电",
-      "pct": -0.72,
-      "netflow": 357674.0,
-      "up": 0,
-      "down": 2,
-      "netrate": 1.04
-    },
-    {
-      "code": "BK1539",
-      "name": "定制家居",
-      "pct": -0.72,
-      "netflow": -59802.0,
-      "up": 4,
-      "down": 9,
-      "netrate": -0.01
-    },
-    {
-      "code": "BK1321",
-      "name": "火电设备",
-      "pct": -0.72,
-      "netflow": 84123967.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 26.35
-    },
-    {
-      "code": "BK1506",
-      "name": "农业综合Ⅲ",
-      "pct": -0.73,
-      "netflow": -2551087.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -6.01
-    },
-    {
-      "code": "BK1257",
-      "name": "农业综合Ⅱ",
-      "pct": -0.73,
-      "netflow": -2551087.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -6.01
-    },
-    {
-      "code": "BK1472",
-      "name": "基建市政工程",
-      "pct": -0.74,
-      "netflow": 87850656.0,
-      "up": 12,
-      "down": 12,
-      "netrate": 3.07
-    },
-    {
-      "code": "BK1453",
-      "name": "彩电",
-      "pct": -0.74,
-      "netflow": -29928764.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -2.59
-    },
-    {
-      "code": "BK1535",
-      "name": "纸包装",
-      "pct": -0.74,
-      "netflow": -28802762.0,
-      "up": 5,
-      "down": 15,
-      "netrate": -1.75
-    },
-    {
-      "code": "BK1562",
-      "name": "人工景区",
-      "pct": -0.74,
-      "netflow": -20385672.0,
-      "up": 0,
-      "down": 5,
-      "netrate": -6.95
-    },
-    {
-      "code": "BK1604",
-      "name": "医疗耗材",
-      "pct": -0.74,
-      "netflow": -45275138.0,
-      "up": 17,
-      "down": 40,
-      "netrate": -1.36
-    },
-    {
-      "code": "BK1225",
-      "name": "服装家纺",
-      "pct": -0.74,
-      "netflow": -34830459.0,
-      "up": 17,
-      "down": 38,
-      "netrate": -0.92
-    },
-    {
-      "code": "BK0436",
-      "name": "纺织服饰",
-      "pct": -0.75,
-      "netflow": -62564720.0,
-      "up": 31,
-      "down": 71,
-      "netrate": -0.86
-    },
-    {
-      "code": "BK1580",
-      "name": "肉制品",
-      "pct": -0.75,
-      "netflow": -19295127.0,
-      "up": 1,
-      "down": 7,
-      "netrate": -3.62
-    },
-    {
-      "code": "BK1577",
-      "name": "啤酒",
-      "pct": -0.76,
-      "netflow": -15000363.0,
-      "up": 3,
-      "down": 4,
-      "netrate": -2.05
-    },
-    {
-      "code": "BK1239",
-      "name": "白色家电",
-      "pct": -0.76,
-      "netflow": -101736480.0,
-      "up": 2,
-      "down": 8,
-      "netrate": -2.11
-    },
-    {
-      "code": "BK1540",
-      "name": "其他家居用品",
-      "pct": -0.77,
-      "netflow": -7759491.0,
-      "up": 11,
-      "down": 18,
-      "netrate": -0.65
-    },
-    {
-      "code": "BK1237",
-      "name": "自动化设备",
-      "pct": -0.77,
-      "netflow": 70557920.0,
-      "up": 29,
-      "down": 69,
-      "netrate": 0.26
-    },
-    {
-      "code": "BK0438",
-      "name": "食品饮料",
-      "pct": -0.79,
-      "netflow": -353092640.0,
-      "up": 33,
-      "down": 97,
-      "netrate": -1.51
-    },
-    {
-      "code": "BK0478",
-      "name": "有色金属",
-      "pct": -0.79,
-      "netflow": -1671442176.0,
-      "up": 45,
-      "down": 95,
-      "netrate": -3.11
-    },
-    {
-      "code": "BK1519",
-      "name": "电动乘用车",
-      "pct": -0.8,
-      "netflow": -182891644.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -9.54
-    },
-    {
-      "code": "BK0424",
-      "name": "水泥",
-      "pct": -0.8,
-      "netflow": -36487055.0,
-      "up": 10,
-      "down": 11,
-      "netrate": -2.2
-    },
-    {
-      "code": "BK1334",
-      "name": "光学元件",
-      "pct": -0.82,
-      "netflow": -307315840.0,
-      "up": 10,
-      "down": 16,
-      "netrate": -3.73
-    },
-    {
-      "code": "BK1443",
-      "name": "橡胶助剂",
-      "pct": -0.83,
-      "netflow": -42352145.0,
-      "up": 1,
-      "down": 1,
-      "netrate": -3.77
-    },
-    {
-      "code": "BK1352",
-      "name": "非运动服装",
-      "pct": -0.84,
-      "netflow": 1180023.0,
-      "up": 8,
-      "down": 24,
-      "netrate": 0.06
-    },
-    {
-      "code": "BK0420",
-      "name": "航空机场",
-      "pct": -0.84,
-      "netflow": -809280.0,
-      "up": 1,
-      "down": 12,
-      "netrate": -0.03
-    },
-    {
-      "code": "BK1459",
-      "name": "清洁小家电",
-      "pct": -0.84,
-      "netflow": 26772912.0,
-      "up": 3,
-      "down": 6,
-      "netrate": 2.03
-    },
-    {
-      "code": "BK1452",
-      "name": "卫浴电器",
-      "pct": -0.84,
-      "netflow": -17682024.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -6.75
-    },
-    {
-      "code": "BK1216",
-      "name": "医药生物",
-      "pct": -0.85,
-      "netflow": -1518138832.0,
-      "up": 123,
-      "down": 374,
-      "netrate": -2.53
-    },
-    {
-      "code": "BK1385",
-      "name": "航天装备Ⅲ",
-      "pct": -0.86,
-      "netflow": -79137247.0,
-      "up": 2,
-      "down": 7,
-      "netrate": -5.64
-    },
-    {
-      "code": "BK1232",
-      "name": "航天装备Ⅱ",
-      "pct": -0.86,
-      "netflow": -79137247.0,
-      "up": 2,
-      "down": 7,
-      "netrate": -5.64
-    },
-    {
-      "code": "BK1294",
-      "name": "门户网站",
-      "pct": -0.86,
-      "netflow": -181391465.0,
-      "up": 3,
-      "down": 6,
-      "netrate": -11.24
-    },
-    {
-      "code": "BK1594",
-      "name": "化学制剂",
-      "pct": -0.86,
-      "netflow": -323927632.0,
-      "up": 30,
-      "down": 82,
-      "netrate": -2.48
-    },
-    {
-      "code": "BK1581",
-      "name": "预加工食品",
-      "pct": -0.88,
-      "netflow": -86972699.0,
-      "up": 3,
-      "down": 7,
-      "netrate": -6.73
-    },
-    {
-      "code": "BK0465",
-      "name": "化学制药",
-      "pct": -0.89,
-      "netflow": -414414304.0,
-      "up": 41,
-      "down": 115,
-      "netrate": -2.55
-    },
-    {
-      "code": "BK1306",
-      "name": "蓄电池及其他电池",
-      "pct": -0.9,
-      "netflow": -44075262.0,
-      "up": 2,
-      "down": 7,
-      "netrate": -1.82
-    },
-    {
-      "code": "BK1252",
-      "name": "化妆品",
-      "pct": -0.9,
-      "netflow": -32770332.0,
-      "up": 3,
-      "down": 13,
-      "netrate": -4.28
-    },
-    {
-      "code": "BK1041",
-      "name": "医疗器械",
-      "pct": -0.9,
-      "netflow": -394124256.0,
-      "up": 35,
-      "down": 104,
-      "netrate": -3.32
-    },
-    {
-      "code": "BK1425",
-      "name": "胶黏剂及胶带",
-      "pct": -0.9,
-      "netflow": -38070674.0,
-      "up": 2,
-      "down": 4,
-      "netrate": -3.05
-    },
-    {
-      "code": "BK1433",
-      "name": "复合肥",
-      "pct": -0.9,
-      "netflow": 24132764.0,
-      "up": 2,
-      "down": 7,
-      "netrate": 2.8
-    },
-    {
-      "code": "BK1590",
-      "name": "其他通信设备",
-      "pct": -0.9,
-      "netflow": -26599317.0,
-      "up": 1,
-      "down": 13,
-      "netrate": -2.37
-    },
-    {
-      "code": "BK1274",
-      "name": "炼化及贸易",
-      "pct": -0.91,
-      "netflow": 72957808.0,
-      "up": 12,
-      "down": 16,
-      "netrate": 2.0
-    },
-    {
-      "code": "BK1527",
-      "name": "轮胎轮毂",
-      "pct": -0.92,
-      "netflow": -79507687.0,
-      "up": 8,
-      "down": 13,
-      "netrate": -3.42
-    },
-    {
-      "code": "BK1586",
-      "name": "软饮料",
-      "pct": -0.93,
-      "netflow": -33858115.0,
-      "up": 2,
-      "down": 8,
-      "netrate": -3.02
-    },
-    {
-      "code": "BK1446",
-      "name": "其他计算机设备",
-      "pct": -0.93,
-      "netflow": -283844992.0,
-      "up": 17,
-      "down": 44,
-      "netrate": -1.38
-    },
-    {
-      "code": "BK1531",
-      "name": "商用载客车",
-      "pct": -0.93,
-      "netflow": -2668368.0,
-      "up": 1,
-      "down": 4,
-      "netrate": -0.35
-    },
-    {
-      "code": "BK1513",
-      "name": "海洋捕捞",
-      "pct": -0.94,
-      "netflow": -2514184.0,
-      "up": 0,
-      "down": 2,
-      "netrate": -2.97
-    },
-    {
-      "code": "BK1402",
-      "name": "楼宇设备",
-      "pct": -0.94,
-      "netflow": -5954675.0,
-      "up": 4,
-      "down": 10,
-      "netrate": -1.13
-    },
-    {
-      "code": "BK1564",
-      "name": "体育Ⅲ",
-      "pct": -0.94,
-      "netflow": 14039791.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 9.47
-    },
-    {
-      "code": "BK1273",
-      "name": "体育Ⅱ",
-      "pct": -0.94,
-      "netflow": 14039791.0,
-      "up": 1,
-      "down": 2,
-      "netrate": 9.47
-    },
-    {
-      "code": "BK1244",
-      "name": "小家电",
-      "pct": -0.95,
-      "netflow": 157405360.0,
-      "up": 8,
-      "down": 15,
-      "netrate": 3.41
-    },
-    {
-      "code": "BK1595",
-      "name": "原料药",
-      "pct": -0.95,
-      "netflow": -90486670.0,
-      "up": 11,
-      "down": 33,
-      "netrate": -2.82
-    },
-    {
-      "code": "BK1325",
-      "name": "半导体材料",
-      "pct": -0.95,
-      "netflow": -331623024.0,
-      "up": 12,
-      "down": 18,
-      "netrate": -2.4
-    },
-    {
-      "code": "BK1386",
-      "name": "军工电子Ⅲ",
-      "pct": -0.96,
-      "netflow": -297083296.0,
-      "up": 18,
-      "down": 41,
-      "netrate": -2.6
-    },
-    {
-      "code": "BK1233",
-      "name": "军工电子Ⅱ",
-      "pct": -0.96,
-      "netflow": -297083296.0,
-      "up": 18,
-      "down": 41,
-      "netrate": -2.6
-    },
-    {
-      "code": "BK1551",
-      "name": "百货",
-      "pct": -0.97,
-      "netflow": -51430467.0,
-      "up": 2,
-      "down": 15,
-      "netrate": -2.84
-    },
-    {
-      "code": "BK1605",
-      "name": "医疗设备",
-      "pct": -0.97,
-      "netflow": -276055504.0,
-      "up": 7,
-      "down": 35,
-      "netrate": -4.06
-    },
-    {
-      "code": "BK1596",
-      "name": "其他生物制品",
-      "pct": -0.99,
-      "netflow": -79009652.0,
-      "up": 5,
-      "down": 30,
-      "netrate": -1.61
-    },
-    {
-      "code": "BK1319",
-      "name": "硅料硅片",
-      "pct": -0.99,
-      "netflow": -3427238.0,
-      "up": 3,
-      "down": 2,
-      "netrate": -0.34
-    },
-    {
-      "code": "BK1561",
-      "name": "旅游综合",
-      "pct": -1.0,
-      "netflow": -27628170.0,
-      "up": 2,
-      "down": 7,
-      "netrate": -3.32
-    },
-    {
-      "code": "BK1553",
-      "name": "多业态零售",
-      "pct": -1.0,
-      "netflow": -33091623.0,
-      "up": 1,
-      "down": 13,
-      "netrate": -4.4
-    },
-    {
-      "code": "BK1500",
-      "name": "医美耗材",
-      "pct": -1.0,
-      "netflow": -8885335.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -2.42
-    },
-    {
-      "code": "BK1588",
-      "name": "通信工程及服务",
-      "pct": -1.01,
-      "netflow": -35628584.0,
-      "up": 2,
-      "down": 15,
-      "netrate": -3.04
-    },
-    {
-      "code": "BK1486",
-      "name": "仓储物流",
-      "pct": -1.01,
-      "netflow": -2157038.0,
-      "up": 1,
-      "down": 5,
-      "netrate": -0.74
-    },
-    {
-      "code": "BK1282",
-      "name": "饮料乳品",
-      "pct": -1.01,
-      "netflow": -44650012.0,
-      "up": 5,
-      "down": 25,
-      "netrate": -1.11
-    },
-    {
-      "code": "BK1036",
-      "name": "半导体",
-      "pct": -1.02,
-      "netflow": -3221441792.0,
-      "up": 55,
-      "down": 134,
-      "netrate": -2.61
-    },
-    {
-      "code": "BK0735",
-      "name": "计算机设备",
-      "pct": -1.02,
-      "netflow": -492013440.0,
-      "up": 21,
-      "down": 64,
-      "netrate": -2.01
-    },
-    {
-      "code": "BK0456",
-      "name": "家用电器",
-      "pct": -1.02,
-      "netflow": -172694400.0,
-      "up": 29,
-      "down": 74,
-      "netrate": -0.85
-    },
-    {
-      "code": "BK1381",
-      "name": "燃气Ⅲ",
-      "pct": -1.03,
-      "netflow": -129542696.0,
-      "up": 10,
-      "down": 17,
-      "netrate": -5.18
-    },
-    {
-      "code": "BK1028",
-      "name": "燃气Ⅱ",
-      "pct": -1.03,
-      "netflow": -129542696.0,
-      "up": 10,
-      "down": 17,
-      "netrate": -5.18
-    },
-    {
-      "code": "BK1449",
-      "name": "冰洗",
-      "pct": -1.04,
-      "netflow": -20069447.0,
-      "up": 1,
-      "down": 5,
-      "netrate": -1.91
-    },
-    {
-      "code": "BK1412",
-      "name": "氨纶",
-      "pct": -1.05,
-      "netflow": -41345274.0,
-      "up": 0,
-      "down": 2,
-      "netrate": -11.05
-    },
-    {
-      "code": "BK1603",
-      "name": "体外诊断",
-      "pct": -1.05,
-      "netflow": -72793623.0,
-      "up": 11,
-      "down": 29,
-      "netrate": -4.21
-    },
-    {
-      "code": "BK1585",
-      "name": "乳品",
-      "pct": -1.05,
-      "netflow": -10791900.0,
-      "up": 3,
-      "down": 17,
-      "netrate": -0.37
-    },
-    {
-      "code": "BK0458",
-      "name": "仪器仪表",
-      "pct": -1.05,
-      "netflow": -315342928.0,
-      "up": 15,
-      "down": 43,
-      "netrate": -3.9
-    },
-    {
-      "code": "BK1496",
-      "name": "洗护用品",
-      "pct": -1.06,
-      "netflow": 1628934.0,
-      "up": 1,
-      "down": 4,
-      "netrate": 0.96
-    },
-    {
-      "code": "BK0471",
-      "name": "化学纤维",
-      "pct": -1.07,
-      "netflow": -118252851.0,
-      "up": 9,
-      "down": 20,
-      "netrate": -4.63
-    },
-    {
-      "code": "BK1351",
-      "name": "印染",
-      "pct": -1.07,
-      "netflow": -1043802.0,
-      "up": 1,
-      "down": 2,
-      "netrate": -0.58
-    },
-    {
-      "code": "BK0736",
-      "name": "通信服务",
-      "pct": -1.1,
-      "netflow": -283158160.0,
-      "up": 9,
-      "down": 32,
-      "netrate": -2.92
-    },
-    {
-      "code": "BK1455",
-      "name": "家电零部件Ⅲ",
-      "pct": -1.1,
-      "netflow": -201822576.0,
-      "up": 9,
-      "down": 27,
-      "netrate": -3.35
-    },
-    {
-      "code": "BK1242",
-      "name": "家电零部件Ⅱ",
-      "pct": -1.1,
-      "netflow": -201822576.0,
-      "up": 9,
-      "down": 27,
-      "netrate": -3.35
-    },
-    {
-      "code": "BK1600",
-      "name": "医疗研发外包",
-      "pct": -1.11,
-      "netflow": -519676704.0,
-      "up": 7,
-      "down": 23,
-      "netrate": -3.99
-    },
-    {
-      "code": "BK1338",
-      "name": "消费电子零部件及组装",
-      "pct": -1.11,
-      "netflow": -1045015136.0,
-      "up": 23,
-      "down": 60,
-      "netrate": -4.77
-    },
-    {
-      "code": "BK1037",
-      "name": "消费电子",
-      "pct": -1.11,
-      "netflow": -801944384.0,
-      "up": 24,
-      "down": 70,
-      "netrate": -3.07
-    },
-    {
-      "code": "BK1498",
-      "name": "品牌化妆品",
-      "pct": -1.11,
-      "netflow": -31607101.0,
-      "up": 0,
-      "down": 8,
-      "netrate": -5.25
-    },
-    {
-      "code": "BK1400",
-      "name": "制冷空调设备",
-      "pct": -1.12,
-      "netflow": -36476717.0,
-      "up": 4,
-      "down": 15,
-      "netrate": -1.4
-    },
-    {
-      "code": "BK0727",
-      "name": "医疗服务",
-      "pct": -1.13,
-      "netflow": -611963296.0,
-      "up": 11,
-      "down": 44,
-      "netrate": -3.7
-    },
-    {
-      "code": "BK1492",
-      "name": "焦炭Ⅲ",
-      "pct": -1.13,
-      "netflow": -36182644.0,
-      "up": 2,
-      "down": 4,
-      "netrate": -7.29
-    },
-    {
-      "code": "BK1249",
-      "name": "焦炭Ⅱ",
-      "pct": -1.13,
-      "netflow": -36182644.0,
-      "up": 2,
-      "down": 4,
-      "netrate": -7.29
-    },
-    {
-      "code": "BK1266",
-      "name": "文娱用品",
-      "pct": -1.13,
-      "netflow": -12689423.0,
-      "up": 2,
-      "down": 18,
-      "netrate": -0.68
-    },
-    {
-      "code": "BK1560",
-      "name": "酒店",
-      "pct": -1.14,
-      "netflow": -5337261.0,
-      "up": 1,
-      "down": 5,
-      "netrate": -0.88
-    },
-    {
-      "code": "BK1354",
-      "name": "鞋帽及其他",
-      "pct": -1.14,
-      "netflow": -34808070.0,
-      "up": 4,
-      "down": 8,
-      "netrate": -2.82
-    },
-    {
-      "code": "BK1407",
-      "name": "工控设备",
-      "pct": -1.15,
-      "netflow": -117388784.0,
-      "up": 5,
-      "down": 27,
-      "netrate": -1.75
-    },
-    {
-      "code": "BK1214",
-      "name": "社会服务",
-      "pct": -1.15,
-      "netflow": -442231792.0,
-      "up": 25,
-      "down": 66,
-      "netrate": -4.16
-    },
-    {
-      "code": "BK1207",
-      "name": "计算机",
-      "pct": -1.15,
-      "netflow": -3038559232.0,
-      "up": 77,
-      "down": 278,
-      "netrate": -2.51
-    },
-    {
-      "code": "BK1337",
-      "name": "品牌消费电子",
-      "pct": -1.15,
-      "netflow": 243070768.0,
-      "up": 1,
-      "down": 10,
-      "netrate": 5.69
-    },
-    {
-      "code": "BK1457",
-      "name": "厨房小家电",
-      "pct": -1.16,
-      "netflow": 134004982.0,
-      "up": 4,
-      "down": 6,
-      "netrate": 4.2
-    },
-    {
-      "code": "BK1479",
-      "name": "航空运输",
-      "pct": -1.18,
-      "netflow": 22574992.0,
-      "up": 0,
-      "down": 9,
-      "netrate": 0.95
-    },
-    {
-      "code": "BK1444",
-      "name": "IT服务Ⅲ",
-      "pct": -1.19,
-      "netflow": -1035558912.0,
-      "up": 28,
-      "down": 103,
-      "netrate": -2.34
-    },
-    {
-      "code": "BK1238",
-      "name": "IT服务Ⅱ",
-      "pct": -1.19,
-      "netflow": -1035558912.0,
-      "up": 28,
-      "down": 103,
-      "netrate": -2.34
-    },
-    {
-      "code": "BK0737",
-      "name": "软件开发",
-      "pct": -1.19,
-      "netflow": -1510987008.0,
-      "up": 28,
-      "down": 111,
-      "netrate": -2.89
-    },
-    {
-      "code": "BK1328",
-      "name": "集成电路封测",
-      "pct": -1.19,
-      "netflow": -312566656.0,
-      "up": 3,
-      "down": 11,
-      "netrate": -4.04
-    },
-    {
-      "code": "BK1287",
-      "name": "工业金属",
-      "pct": -1.2,
-      "netflow": -709526992.0,
-      "up": 12,
-      "down": 41,
-      "netrate": -6.5
-    },
-    {
-      "code": "BK0486",
-      "name": "传媒",
-      "pct": -1.21,
-      "netflow": -1500851072.0,
-      "up": 30,
-      "down": 97,
-      "netrate": -6.6
-    },
-    {
-      "code": "BK1534",
-      "name": "印刷",
-      "pct": -1.25,
-      "netflow": -2755758.0,
-      "up": 0,
-      "down": 4,
-      "netrate": -1.8
-    },
-    {
-      "code": "BK1445",
-      "name": "安防设备",
-      "pct": -1.25,
-      "netflow": -208168430.0,
-      "up": 4,
-      "down": 20,
-      "netrate": -5.45
-    },
-    {
-      "code": "BK1406",
-      "name": "印刷包装机械",
-      "pct": -1.26,
-      "netflow": 447645.0,
-      "up": 2,
-      "down": 9,
-      "netrate": 0.06
-    },
-    {
-      "code": "BK1221",
-      "name": "数字媒体",
-      "pct": -1.28,
-      "netflow": -461656843.0,
-      "up": 3,
-      "down": 13,
-      "netrate": -10.04
-    },
-    {
-      "code": "BK1552",
-      "name": "超市",
-      "pct": -1.29,
-      "netflow": -67621432.0,
-      "up": 2,
-      "down": 6,
-      "netrate": -6.11
-    },
-    {
-      "code": "BK1408",
-      "name": "机器人",
-      "pct": -1.3,
-      "netflow": 58254272.0,
-      "up": 4,
-      "down": 18,
-      "netrate": 0.56
-    },
-    {
-      "code": "BK1344",
-      "name": "产业地产",
-      "pct": -1.3,
-      "netflow": -81407526.0,
-      "up": 1,
-      "down": 13,
-      "netrate": -5.05
-    },
-    {
-      "code": "BK1421",
-      "name": "钛白粉",
-      "pct": -1.31,
-      "netflow": -42564172.0,
-      "up": 2,
-      "down": 4,
-      "netrate": -5.95
-    },
-    {
-      "code": "BK1607",
-      "name": "医药流通",
-      "pct": -1.33,
-      "netflow": -28030895.0,
-      "up": 5,
-      "down": 19,
-      "netrate": -1.14
-    },
-    {
-      "code": "BK1543",
-      "name": "娱乐用品",
-      "pct": -1.34,
-      "netflow": -2479416.0,
-      "up": 1,
-      "down": 13,
-      "netrate": -0.16
-    },
-    {
-      "code": "BK1508",
-      "name": "畜禽饲料",
-      "pct": -1.34,
-      "netflow": -15253087.0,
-      "up": 1,
-      "down": 10,
-      "netrate": -2.11
-    },
-    {
-      "code": "BK1555",
-      "name": "专业连锁Ⅲ",
-      "pct": -1.34,
-      "netflow": -7778974.0,
-      "up": 2,
-      "down": 5,
-      "netrate": -1.88
-    },
-    {
-      "code": "BK1270",
-      "name": "专业连锁Ⅱ",
-      "pct": -1.34,
-      "netflow": -7778974.0,
-      "up": 2,
-      "down": 5,
-      "netrate": -1.88
-    },
-    {
-      "code": "BK1576",
-      "name": "调味发酵品Ⅲ",
-      "pct": -1.34,
-      "netflow": 4745410.0,
-      "up": 3,
-      "down": 11,
-      "netrate": 0.18
-    },
-    {
-      "code": "BK1278",
-      "name": "调味发酵品Ⅱ",
-      "pct": -1.34,
-      "netflow": 4745410.0,
-      "up": 3,
-      "down": 11,
-      "netrate": 0.18
-    },
-    {
-      "code": "BK1016",
-      "name": "汽车服务",
-      "pct": -1.35,
-      "netflow": -75770390.0,
-      "up": 1,
-      "down": 7,
-      "netrate": -9.51
-    },
-    {
-      "code": "BK1307",
-      "name": "电机Ⅲ",
-      "pct": -1.35,
-      "netflow": -231841965.0,
-      "up": 4,
-      "down": 21,
-      "netrate": -4.85
-    },
-    {
-      "code": "BK1030",
-      "name": "电机Ⅱ",
-      "pct": -1.35,
-      "netflow": -231841965.0,
-      "up": 4,
-      "down": 21,
-      "netrate": -4.85
-    },
-    {
-      "code": "BK1615",
-      "name": "铜",
-      "pct": -1.38,
-      "netflow": -345544160.0,
-      "up": 2,
-      "down": 14,
-      "netrate": -7.03
-    },
-    {
-      "code": "BK1355",
-      "name": "运动服装",
-      "pct": -1.41,
-      "netflow": -715141.0,
-      "up": 0,
-      "down": 4,
-      "netrate": -0.26
-    },
-    {
-      "code": "BK1413",
-      "name": "涤纶",
-      "pct": -1.42,
-      "netflow": -68246890.0,
-      "up": 2,
-      "down": 9,
-      "netrate": -4.68
-    },
-    {
-      "code": "BK1429",
-      "name": "食品及饲料添加剂",
-      "pct": -1.44,
-      "netflow": -61271823.0,
-      "up": 2,
-      "down": 23,
-      "netrate": -2.43
-    },
-    {
-      "code": "BK1042",
-      "name": "医药商业",
-      "pct": -1.44,
-      "netflow": -16818256.0,
-      "up": 5,
-      "down": 27,
-      "netrate": -0.49
-    },
-    {
-      "code": "BK1613",
-      "name": "铝",
-      "pct": -1.45,
-      "netflow": -314020784.0,
-      "up": 6,
-      "down": 20,
-      "netrate": -6.67
-    },
-    {
-      "code": "BK1437",
-      "name": "改性塑料",
-      "pct": -1.46,
-      "netflow": -60795994.0,
-      "up": 2,
-      "down": 20,
-      "netrate": -3.54
-    },
-    {
-      "code": "BK1292",
-      "name": "广告媒体",
-      "pct": -1.46,
-      "netflow": -432839.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -0.06
-    },
-    {
-      "code": "BK1601",
-      "name": "医院",
-      "pct": -1.48,
-      "netflow": -90721403.0,
-      "up": 3,
-      "down": 13,
-      "netrate": -3.94
-    },
-    {
-      "code": "BK1463",
-      "name": "水泥制品",
-      "pct": -1.48,
-      "netflow": 1404413.0,
-      "up": 1,
-      "down": 6,
-      "netrate": 0.66
-    },
-    {
-      "code": "BK1330",
-      "name": "模拟芯片设计",
-      "pct": -1.49,
-      "netflow": -291804016.0,
-      "up": 5,
-      "down": 32,
-      "netrate": -3.69
-    },
-    {
-      "code": "BK1259",
-      "name": "养殖业",
-      "pct": -1.49,
-      "netflow": -317329056.0,
-      "up": 4,
-      "down": 16,
-      "netrate": -5.6
-    },
-    {
-      "code": "BK1045",
-      "name": "房地产服务",
-      "pct": -1.5,
-      "netflow": -6870546.0,
-      "up": 4,
-      "down": 11,
-      "netrate": -0.5
-    },
-    {
-      "code": "BK1511",
-      "name": "肉鸡养殖",
-      "pct": -1.5,
-      "netflow": -4626470.0,
-      "up": 1,
-      "down": 6,
-      "netrate": -0.78
-    },
-    {
-      "code": "BK1211",
-      "name": "汽车",
-      "pct": -1.51,
-      "netflow": -1683197008.0,
-      "up": 62,
-      "down": 260,
-      "netrate": -3.02
-    },
-    {
-      "code": "BK1584",
-      "name": "熟食",
-      "pct": -1.51,
-      "netflow": -12460257.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -10.6
-    },
-    {
-      "code": "BK1526",
-      "name": "底盘与发动机系统",
-      "pct": -1.55,
-      "netflow": -379853024.0,
-      "up": 20,
-      "down": 92,
-      "netrate": -1.54
-    },
-    {
-      "code": "BK1362",
-      "name": "其他多元金融",
-      "pct": -1.55,
-      "netflow": -4401452.0,
-      "up": 0,
-      "down": 1,
-      "netrate": -6.09
-    },
-    {
-      "code": "BK1589",
-      "name": "通信应用增值服务",
-      "pct": -1.57,
-      "netflow": -467479936.0,
-      "up": 4,
-      "down": 17,
-      "netrate": -8.28
-    },
-    {
-      "code": "BK0481",
-      "name": "汽车零部件",
-      "pct": -1.6,
-      "netflow": -1161669856.0,
-      "up": 46,
-      "down": 225,
-      "netrate": -2.5
-    },
-    {
-      "code": "BK1388",
-      "name": "大气治理",
-      "pct": -1.61,
-      "netflow": -4968263.0,
-      "up": 1,
-      "down": 4,
-      "netrate": -2.06
-    },
-    {
-      "code": "BK1301",
-      "name": "游戏Ⅲ",
-      "pct": -1.67,
-      "netflow": -305351078.0,
-      "up": 3,
-      "down": 20,
-      "netrate": -7.64
-    },
-    {
-      "code": "BK1046",
-      "name": "游戏Ⅱ",
-      "pct": -1.67,
-      "netflow": -305351078.0,
-      "up": 3,
-      "down": 20,
-      "netrate": -7.64
-    },
-    {
-      "code": "BK1295",
-      "name": "其他数字媒体",
-      "pct": -1.68,
-      "netflow": -83256403.0,
-      "up": 0,
-      "down": 3,
-      "netrate": -6.87
-    },
-    {
-      "code": "BK1529",
-      "name": "汽车电子电气系统",
-      "pct": -1.7,
-      "netflow": -144640948.0,
-      "up": 7,
-      "down": 33,
-      "netrate": -3.26
-    },
-    {
-      "code": "BK1202",
-      "name": "房地产",
-      "pct": -1.7,
-      "netflow": -269971696.0,
-      "up": 23,
-      "down": 70,
-      "netrate": -2.62
-    },
-    {
-      "code": "BK1220",
-      "name": "广告营销",
-      "pct": -1.72,
-      "netflow": -598173344.0,
-      "up": 5,
-      "down": 23,
-      "netrate": -9.28
-    },
-    {
-      "code": "BK1357",
-      "name": "钟表珠宝",
-      "pct": -1.72,
-      "netflow": -36852612.0,
-      "up": 0,
-      "down": 15,
-      "netrate": -2.14
-    },
-    {
-      "code": "BK1331",
-      "name": "数字芯片设计",
-      "pct": -1.74,
-      "netflow": -1642320384.0,
-      "up": 11,
-      "down": 45,
-      "netrate": -3.26
-    },
-    {
-      "code": "BK0451",
-      "name": "房地产开发",
-      "pct": -1.74,
-      "netflow": -263101152.0,
-      "up": 19,
-      "down": 59,
-      "netrate": -2.94
-    }
-  ],
+  "industries": [],
   "concepts": [],
-  "top_boards": [
-    {
-      "code": "BK1592",
-      "name": "通信线缆及配套",
-      "pct": 5.13,
-      "netflow": 1772914752.0,
-      "up": 12,
-      "down": 2,
-      "netrate": 14.09,
-      "pct5": -11.35,
-      "pct20": -10.61
-    },
-    {
-      "code": "BK1518",
-      "name": "种子",
-      "pct": 3.08,
-      "netflow": 164135556.0,
-      "up": 10,
-      "down": 0,
-      "netrate": 10.17,
-      "pct5": -1.68,
-      "pct20": -2.97
-    },
-    {
-      "code": "BK1462",
-      "name": "玻纤制造",
-      "pct": 3.04,
-      "netflow": 373201536.0,
-      "up": 8,
-      "down": 0,
-      "netrate": 8.41,
-      "pct5": -7.42,
-      "pct20": -12.57
-    },
-    {
-      "code": "BK1401",
-      "name": "纺织服装设备",
-      "pct": 2.58,
-      "netflow": 100873248.0,
-      "up": 8,
-      "down": 6,
-      "netrate": 6.03,
-      "pct5": -3.17,
-      "pct20": -4.73
-    },
-    {
-      "code": "BK1395",
-      "name": "机床工具",
-      "pct": 2.56,
-      "netflow": 559256464.0,
-      "up": 17,
-      "down": 4,
-      "netrate": 5.86
-    },
-    {
-      "code": "BK1487",
-      "name": "公路货运",
-      "pct": 2.42,
-      "netflow": 20082418.0,
-      "up": 4,
-      "down": 0,
-      "netrate": 7.45
-    },
-    {
-      "code": "BK1515",
-      "name": "粮食种植",
-      "pct": 2.37,
-      "netflow": -5601828.0,
-      "up": 2,
-      "down": 0,
-      "netrate": -1.26
-    },
-    {
-      "code": "BK0546",
-      "name": "玻璃玻纤",
-      "pct": 2.16,
-      "netflow": 334144224.0,
-      "up": 14,
-      "down": 0,
-      "netrate": 5.91
-    },
-    {
-      "code": "BK1261",
-      "name": "种植业",
-      "pct": 1.85,
-      "netflow": 157221800.0,
-      "up": 19,
-      "down": 2,
-      "netrate": 5.87
-    },
-    {
-      "code": "BK1380",
-      "name": "水力发电",
-      "pct": 1.84,
-      "netflow": 39764640.0,
-      "up": 10,
-      "down": 1,
-      "netrate": 0.92
-    }
-  ],
+  "top_boards": [],
   "top_concepts": [],
   "breadth": {
-    "up": 1924,
-    "down": 3185
+    "up": 0,
+    "down": 0
   },
   "zt_pool": [
     {
-      "c": "002212",
+      "c": "002912",
       "m": 0,
-      "n": "天融信",
-      "p": 9320,
-      "zdp": 10.035419464111328,
-      "amount": 2405814176,
-      "ltsz": 10875034385.56,
-      "tshare": 10992510087.04,
-      "hs": 22.278278350830078,
-      "lbc": 3,
-      "fbt": 92500,
-      "lbt": 94221,
-      "fund": 236143477,
-      "zbc": 3,
-      "hybk": "软件开发",
-      "zttj": {
-        "days": 9,
-        "ct": 5
-      }
-    },
-    {
-      "c": "600135",
-      "m": 1,
-      "n": "乐凯胶片",
-      "p": 7140,
-      "zdp": 10.01540756225586,
-      "amount": 59251211,
-      "ltsz": 3950612686.8599997,
-      "tshare": 3950612722.56,
-      "hs": 1.499798059463501,
+      "n": "中新赛克",
+      "p": 25850,
+      "zdp": 10.0,
+      "amount": 101728203,
+      "ltsz": 4193460310.6000004,
+      "tshare": 4413939200.0,
+      "hs": 2.425877332687378,
       "lbc": 1,
       "fbt": 92500,
       "lbt": 92500,
-      "fund": 72673776,
+      "fund": 198400637,
       "zbc": 0,
-      "hybk": "塑料",
+      "hybk": "计算机设",
       "zttj": {
         "days": 1,
         "ct": 1
       }
     },
     {
-      "c": "600120",
+      "c": "605255",
       "m": 1,
-      "n": "浙江东方",
-      "p": 5250,
-      "zdp": 10.06289291381836,
-      "amount": 497375104,
-      "ltsz": 17930752833.0,
-      "tshare": 17930752812.0,
-      "hs": 2.7943308353424072,
-      "lbc": 2,
-      "fbt": 93005,
-      "lbt": 93005,
-      "fund": 211981754,
-      "zbc": 0,
-      "hybk": "多元金融",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "000837",
-      "m": 0,
-      "n": "秦川机床",
-      "p": 14620,
-      "zdp": 10.007524490356445,
-      "amount": 2776974352,
-      "ltsz": 14728151259.939999,
-      "tshare": 14958392180.8,
-      "hs": 19.128047943115234,
+      "n": "天普股份",
+      "p": 27100,
+      "zdp": 9.983766555786133,
+      "amount": 223701275,
+      "ltsz": 3633568000.0,
+      "tshare": 3633568000.0,
+      "hs": 6.888373374938965,
       "lbc": 1,
-      "fbt": 93012,
-      "lbt": 105557,
-      "fund": 80974127,
-      "zbc": 9,
-      "hybk": "通用设备",
-      "zttj": {
-        "days": 3,
-        "ct": 2
-      }
-    },
-    {
-      "c": "600665",
-      "m": 1,
-      "n": "天地源",
-      "p": 2540,
-      "zdp": 9.956709861755371,
-      "amount": 24586322,
-      "ltsz": 2194871203.34,
-      "tshare": 2194871221.12,
-      "hs": 1.1258357763290405,
-      "lbc": 1,
-      "fbt": 93014,
-      "lbt": 93047,
-      "fund": 6830314,
-      "zbc": 1,
-      "hybk": "房地产开",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "605566",
-      "m": 1,
-      "n": "福莱蒽特",
-      "p": 24210,
-      "zdp": 9.99545669555664,
-      "amount": 55225475,
-      "ltsz": 3228161400.0,
-      "tshare": 3228161400.0,
-      "hs": 1.733538269996643,
-      "lbc": 1,
-      "fbt": 93040,
-      "lbt": 93310,
-      "fund": 36702360,
-      "zbc": 1,
-      "hybk": "化学制品",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "600241",
-      "m": 1,
-      "n": "时代万恒",
-      "p": 7330,
-      "zdp": 10.060060501098633,
-      "amount": 107698303,
-      "ltsz": 2157234502.95,
-      "tshare": 2157234480.96,
-      "hs": 5.049332141876221,
-      "lbc": 1,
-      "fbt": 93118,
-      "lbt": 93306,
-      "fund": 39484144,
+      "fbt": 92502,
+      "lbt": 145202,
+      "fund": 2756070,
       "zbc": 2,
-      "hybk": "电池",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002520",
-      "m": 0,
-      "n": "日发精机",
-      "p": 7930,
-      "zdp": 9.986129760742188,
-      "amount": 390924528,
-      "ltsz": 5593212746.03,
-      "tshare": 5949444182.24,
-      "hs": 7.082818984985352,
-      "lbc": 1,
-      "fbt": 93121,
-      "lbt": 93121,
-      "fund": 81243103,
-      "zbc": 0,
-      "hybk": "通用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "000695",
-      "m": 0,
-      "n": "滨海能源",
-      "p": 10430,
-      "zdp": 10.021097183227539,
-      "amount": 86564124,
-      "ltsz": 2315387657.52,
-      "tshare": 2432849013.77,
-      "hs": 3.7672348022460938,
-      "lbc": 1,
-      "fbt": 93142,
-      "lbt": 93142,
-      "fund": 7062153,
-      "zbc": 0,
-      "hybk": "电池",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603595",
-      "m": 1,
-      "n": "东尼电子",
-      "p": 31550,
-      "zdp": 10.006973266601562,
-      "amount": 152978853,
-      "ltsz": 7333555385.3,
-      "tshare": 7333555385.3,
-      "hs": 2.0994713306427,
-      "lbc": 1,
-      "fbt": 93238,
-      "lbt": 94459,
-      "fund": 64797390,
-      "zbc": 1,
-      "hybk": "消费电子",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002645",
-      "m": 0,
-      "n": "华宏科技",
-      "p": 14890,
-      "zdp": 9.970458030700684,
-      "amount": 555360816,
-      "ltsz": 10128378821.43,
-      "tshare": 11213963232.48,
-      "hs": 5.6819963455200195,
-      "lbc": 2,
-      "fbt": 93339,
-      "lbt": 93339,
-      "fund": 108373514,
-      "zbc": 0,
-      "hybk": "环境治理",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "000908",
-      "m": 0,
-      "n": "石药景峰",
-      "p": 5190,
-      "zdp": 9.957627296447754,
-      "amount": 274292192,
-      "ltsz": 4566028881.690001,
-      "tshare": 9132057773.76,
-      "hs": 6.069290637969971,
-      "lbc": 1,
-      "fbt": 93418,
-      "lbt": 104209,
-      "fund": 28242085,
-      "zbc": 3,
-      "hybk": "化学制药",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603026",
-      "m": 1,
-      "n": "石大胜华",
-      "p": 44980,
-      "zdp": 10.002445220947266,
-      "amount": 499544064,
-      "ltsz": 10466891609.72,
-      "tshare": 10466891609.72,
-      "hs": 4.8239641189575195,
-      "lbc": 1,
-      "fbt": 93453,
-      "lbt": 133617,
-      "fund": 43801524,
-      "zbc": 3,
-      "hybk": "电池",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "000890",
-      "m": 0,
-      "n": "法尔胜",
-      "p": 3780,
-      "zdp": 9.883721351623535,
-      "amount": 87861299,
-      "ltsz": 1585676153.8799999,
-      "tshare": 1585724999.04,
-      "hs": 5.6934685707092285,
-      "lbc": 1,
-      "fbt": 93503,
-      "lbt": 93503,
-      "fund": 49913611,
-      "zbc": 0,
-      "hybk": "环保设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002045",
-      "m": 0,
-      "n": "国光电器",
-      "p": 12830,
-      "zdp": 10.034305572509766,
-      "amount": 2088951072,
-      "ltsz": 7208315876.06,
-      "tshare": 7216658634.88,
-      "hs": 29.40819549560547,
-      "lbc": 1,
-      "fbt": 93506,
-      "lbt": 95642,
-      "fund": 98455354,
-      "zbc": 5,
-      "hybk": "消费电子",
-      "zttj": {
-        "days": 12,
-        "ct": 6
-      }
-    },
-    {
-      "c": "301053",
-      "m": 0,
-      "n": "远信工业",
-      "p": 22130,
-      "zdp": 20.010845184326172,
-      "amount": 201733015,
-      "ltsz": 2726939241.72,
-      "tshare": 2918622065.21,
-      "hs": 7.562327861785889,
-      "lbc": 1,
-      "fbt": 93509,
-      "lbt": 132230,
-      "fund": 2995516,
-      "zbc": 2,
-      "hybk": "专用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002522",
-      "m": 0,
-      "n": "浙江众成",
-      "p": 4630,
-      "zdp": 9.97624683380127,
-      "amount": 188501677,
-      "ltsz": 4191121170.2799997,
-      "tshare": 4193758584.96,
-      "hs": 4.565485954284668,
-      "lbc": 1,
-      "fbt": 93815,
-      "lbt": 93815,
-      "fund": 49281622,
-      "zbc": 0,
-      "hybk": "塑料",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603169",
-      "m": 1,
-      "n": "兰石重装",
-      "p": 6280,
-      "zdp": 9.982486724853516,
-      "amount": 372339056,
-      "ltsz": 8203512491.440001,
-      "tshare": 8203512453.76,
-      "hs": 4.71869421005249,
-      "lbc": 1,
-      "fbt": 94918,
-      "lbt": 94918,
-      "fund": 126800221,
-      "zbc": 0,
-      "hybk": "专用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "605006",
-      "m": 1,
-      "n": "山东玻纤",
-      "p": 10730,
-      "zdp": 10.051281929016113,
-      "amount": 203294972,
-      "ltsz": 7013141991.92,
-      "tshare": 7013142077.76,
-      "hs": 2.971219539642334,
-      "lbc": 1,
-      "fbt": 95100,
-      "lbt": 95100,
-      "fund": 70919924,
-      "zbc": 0,
-      "hybk": "玻璃玻纤",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "605011",
-      "m": 1,
-      "n": "杭州热电",
-      "p": 16400,
-      "zdp": 9.993292808532715,
-      "amount": 215788637,
-      "ltsz": 6561639999.999999,
-      "tshare": 6561639999.999999,
-      "hs": 3.404103994369507,
-      "lbc": 1,
-      "fbt": 95106,
-      "lbt": 95106,
-      "fund": 52473899,
-      "zbc": 0,
-      "hybk": "电力",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "600868",
-      "m": 1,
-      "n": "梅雁吉祥",
-      "p": 2890,
-      "zdp": 9.885931968688965,
-      "amount": 583470240,
-      "ltsz": 5485649682.31,
-      "tshare": 5485649662.08,
-      "hs": 10.985391616821289,
-      "lbc": 2,
-      "fbt": 95327,
-      "lbt": 95327,
-      "fund": 63838597,
-      "zbc": 0,
-      "hybk": "电力",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "001332",
-      "m": 0,
-      "n": "锡装股份",
-      "p": 22220,
-      "zdp": 10.0,
-      "amount": 54186777,
-      "ltsz": 1517409377.22,
-      "tshare": 3437122920.0,
-      "hs": 3.6580169200897217,
-      "lbc": 1,
-      "fbt": 100012,
-      "lbt": 100012,
-      "fund": 34898087,
-      "zbc": 0,
-      "hybk": "专用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002255",
-      "m": 0,
-      "n": "海陆重工",
-      "p": 7260,
-      "zdp": 10.0,
-      "amount": 267787305,
-      "ltsz": 4631478834.18,
-      "tshare": 6032196466.559999,
-      "hs": 5.976953029632568,
-      "lbc": 1,
-      "fbt": 100130,
-      "lbt": 100130,
-      "fund": 42601534,
-      "zbc": 0,
-      "hybk": "其他电源",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "600371",
-      "m": 1,
-      "n": "万向德农",
-      "p": 11460,
-      "zdp": 9.980806350708008,
-      "amount": 304654928,
-      "ltsz": 3352943880.0000005,
-      "tshare": 3352943880.0000005,
-      "hs": 9.398075103759766,
-      "lbc": 1,
-      "fbt": 100222,
-      "lbt": 100222,
-      "fund": 64971324,
-      "zbc": 0,
-      "hybk": "种植业",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "003036",
-      "m": 0,
-      "n": "泰坦股份",
-      "p": 25210,
-      "zdp": 9.991273880004883,
-      "amount": 88755963,
-      "ltsz": 5460638369.24,
-      "tshare": 5460778284.74,
-      "hs": 1.6929430961608887,
-      "lbc": 1,
-      "fbt": 100927,
-      "lbt": 100927,
-      "fund": 71573282,
-      "zbc": 0,
-      "hybk": "专用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002579",
-      "m": 0,
-      "n": "中京电子",
-      "p": 13940,
-      "zdp": 10.023677825927734,
-      "amount": 798590576,
-      "ltsz": 8133129302.58,
-      "tshare": 9195242646.08,
-      "hs": 10.173591613769531,
-      "lbc": 1,
-      "fbt": 100933,
-      "lbt": 100933,
-      "fund": 91794900,
-      "zbc": 0,
-      "hybk": "元件",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "600234",
-      "m": 1,
-      "n": "科新发展",
-      "p": 17710,
-      "zdp": 10.0,
-      "amount": 107079191,
-      "ltsz": 4649246431.83,
-      "tshare": 4649246431.83,
-      "hs": 2.371544599533081,
-      "lbc": 1,
-      "fbt": 101406,
-      "lbt": 101406,
-      "fund": 56870334,
-      "zbc": 0,
-      "hybk": "装修装饰",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603261",
-      "m": 1,
-      "n": "立航科技",
-      "p": 43340,
-      "zdp": 10.0,
-      "amount": 174937678,
-      "ltsz": 3359067653.4800005,
-      "tshare": 3359067653.4800005,
-      "hs": 5.642859935760498,
-      "lbc": 1,
-      "fbt": 101407,
-      "lbt": 101407,
-      "fund": 15589398,
-      "zbc": 0,
-      "hybk": "航空装备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "000555",
-      "m": 0,
-      "n": "神州信息",
-      "p": 14140,
-      "zdp": 10.038910865783691,
-      "amount": 3043340912,
-      "ltsz": 13785324782.18,
-      "tshare": 13797450468.480001,
-      "hs": 23.2357177734375,
-      "lbc": 1,
-      "fbt": 101530,
-      "lbt": 141054,
-      "fund": 71683960,
-      "zbc": 5,
-      "hybk": "IT服务Ⅱ",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603256",
-      "m": 1,
-      "n": "宏和科技",
-      "p": 65560,
-      "zdp": 10.0,
-      "amount": 740418272,
-      "ltsz": 59304687334.200005,
-      "tshare": 59304687530.880005,
-      "hs": 1.2954704761505127,
-      "lbc": 1,
-      "fbt": 101812,
-      "lbt": 101812,
-      "fund": 44758467,
-      "zbc": 0,
-      "hybk": "电子化学",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002491",
-      "m": 0,
-      "n": "通鼎互联",
-      "p": 12310,
-      "zdp": 10.008935928344727,
-      "amount": 876019216,
-      "ltsz": 14482330878.76,
-      "tshare": 15141232245.76,
-      "hs": 6.242186069488525,
-      "lbc": 1,
-      "fbt": 101924,
-      "lbt": 101924,
-      "fund": 141642097,
-      "zbc": 0,
-      "hybk": "通信设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603115",
-      "m": 1,
-      "n": "海星股份",
-      "p": 36520,
-      "zdp": 10.0,
-      "amount": 194681312,
-      "ltsz": 8932156552.0,
-      "tshare": 8932156552.0,
-      "hs": 2.2538888454437256,
-      "lbc": 1,
-      "fbt": 102133,
-      "lbt": 102442,
-      "fund": 18574072,
-      "zbc": 1,
-      "hybk": "电子化学",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "600105",
-      "m": 1,
-      "n": "永鼎股份",
-      "p": 20670,
-      "zdp": 10.005322456359863,
-      "amount": 2525186784,
-      "ltsz": 30219432557.340004,
-      "tshare": 30219432516.000004,
-      "hs": 8.569025039672852,
-      "lbc": 1,
-      "fbt": 103051,
-      "lbt": 133857,
-      "fund": 115603176,
-      "zbc": 6,
-      "hybk": "通信设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "688635",
-      "m": 1,
-      "n": "长进光子",
-      "p": 157270,
-      "zdp": 19.99847412109375,
-      "amount": 438044336,
-      "ltsz": 2972891637.8900003,
-      "tshare": 14731480900.000002,
-      "hs": 15.25450325012207,
-      "lbc": 1,
-      "fbt": 103100,
-      "lbt": 110648,
-      "fund": 60915231,
-      "zbc": 1,
-      "hybk": "通信设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002633",
-      "m": 0,
-      "n": "申科股份",
-      "p": 13050,
-      "zdp": 10.033726692199707,
-      "amount": 48999740,
-      "ltsz": 1951811022.15,
-      "tshare": 1957500000.0,
-      "hs": 2.6115899085998535,
-      "lbc": 1,
-      "fbt": 105836,
-      "lbt": 105836,
-      "fund": 9717030,
-      "zbc": 0,
-      "hybk": "通用设备",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "603826",
-      "m": 1,
-      "n": "坤彩科技",
-      "p": 11510,
-      "zdp": 10.038241386413574,
-      "amount": 190897169,
-      "ltsz": 9803757600.0,
-      "tshare": 9803757600.0,
-      "hs": 2.0225727558135986,
-      "lbc": 1,
-      "fbt": 112551,
-      "lbt": 112551,
-      "fund": 24765583,
-      "zbc": 0,
-      "hybk": "非金属材",
+      "hybk": "汽车零部",
       "zttj": {
         "days": 1,
         "ct": 1
@@ -5048,101 +109,143 @@
       "c": "003016",
       "m": 0,
       "n": "欣贺股份",
-      "p": 6290,
-      "zdp": 9.965035438537598,
-      "amount": 82436800,
-      "ltsz": 2584453076.18,
-      "tshare": 2645080964.64,
-      "hs": 3.257873773574829,
-      "lbc": 1,
-      "fbt": 130003,
-      "lbt": 130003,
-      "fund": 26179609,
+      "p": 6920,
+      "zdp": 10.015897750854492,
+      "amount": 161387206,
+      "ltsz": 2843309266.64,
+      "tshare": 2910009582.72,
+      "hs": 5.677263259887695,
+      "lbc": 2,
+      "fbt": 93000,
+      "lbt": 93000,
+      "fund": 242861552,
       "zbc": 0,
       "hybk": "服装家纺",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002785",
-      "m": 0,
-      "n": "万里石",
-      "p": 30100,
-      "zdp": 10.014619827270508,
-      "amount": 193575260,
-      "ltsz": 5848061967.3,
-      "tshare": 6797022319.5,
-      "hs": 3.4063074588775635,
-      "lbc": 1,
-      "fbt": 130939,
-      "lbt": 130939,
-      "fund": 28697340,
-      "zbc": 0,
-      "hybk": "装修建材",
-      "zttj": {
-        "days": 1,
-        "ct": 1
-      }
-    },
-    {
-      "c": "002235",
-      "m": 0,
-      "n": "安妮股份",
-      "p": 7990,
-      "zdp": 10.055096626281738,
-      "amount": 912462320,
-      "ltsz": 4423090632.9800005,
-      "tshare": 4630782581.12,
-      "hs": 21.96786880493164,
-      "lbc": 2,
-      "fbt": 131357,
-      "lbt": 131357,
-      "fund": 34107712,
-      "zbc": 0,
-      "hybk": "造纸",
       "zttj": {
         "days": 2,
         "ct": 2
       }
     },
     {
-      "c": "002487",
+      "c": "002593",
       "m": 0,
-      "n": "大金重工",
-      "p": 26030,
-      "zdp": 10.01690673828125,
-      "amount": 1100247312,
-      "ltsz": 16422854523.980001,
-      "tshare": 19264434831.68,
-      "hs": 6.873693943023682,
+      "n": "日上集团",
+      "p": 3910,
+      "zdp": 10.14084529876709,
+      "amount": 184890358,
+      "ltsz": 2191571926.39,
+      "tshare": 3143084905.12,
+      "hs": 8.4749755859375,
       "lbc": 1,
-      "fbt": 131624,
-      "lbt": 141851,
-      "fund": 72084072,
-      "zbc": 1,
-      "hybk": "风电设备",
+      "fbt": 93003,
+      "lbt": 103430,
+      "fund": 18089994,
+      "zbc": 5,
+      "hybk": "汽车零部",
       "zttj": {
         "days": 1,
         "ct": 1
       }
     },
     {
-      "c": "603969",
-      "m": 1,
-      "n": "银龙股份",
-      "p": 5690,
-      "zdp": 10.058026313781738,
-      "amount": 211865019,
-      "ltsz": 4852112222.0,
-      "tshare": 4959027367.52,
-      "hs": 4.515320777893066,
+      "c": "002583",
+      "m": 0,
+      "n": "海能达",
+      "p": 9940,
+      "zdp": 9.955751419067383,
+      "amount": 468521216,
+      "ltsz": 12754388658.48,
+      "tshare": 18192827976.96,
+      "hs": 3.7067837715148926,
       "lbc": 1,
-      "fbt": 131821,
-      "lbt": 131821,
-      "fund": 33321129,
+      "fbt": 93009,
+      "lbt": 93009,
+      "fund": 193909341,
       "zbc": 0,
+      "hybk": "通信设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000721",
+      "m": 0,
+      "n": "西安饮食",
+      "p": 8670,
+      "zdp": 10.02538013458252,
+      "amount": 862770960,
+      "ltsz": 4442163870.36,
+      "tshare": 4975837015.68,
+      "hs": 19.532573699951172,
+      "lbc": 1,
+      "fbt": 93015,
+      "lbt": 94603,
+      "fund": 96195384,
+      "zbc": 5,
+      "hybk": "酒店餐饮",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603169",
+      "m": 1,
+      "n": "兰石重装",
+      "p": 6910,
+      "zdp": 10.03184700012207,
+      "amount": 1010091664,
+      "ltsz": 9026476324.18,
+      "tshare": 9026476282.72,
+      "hs": 11.268010139465332,
+      "lbc": 2,
+      "fbt": 93015,
+      "lbt": 100242,
+      "fund": 50234684,
+      "zbc": 7,
+      "hybk": "专用设备",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "603052",
+      "m": 1,
+      "n": "可川科技",
+      "p": 30270,
+      "zdp": 9.992733001708984,
+      "amount": 42167329,
+      "ltsz": 5687650726.14,
+      "tshare": 5687650726.14,
+      "hs": 0.7566878795623779,
+      "lbc": 1,
+      "fbt": 93050,
+      "lbt": 93050,
+      "fund": 44239726,
+      "zbc": 0,
+      "hybk": "消费电子",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002819",
+      "m": 0,
+      "n": "东方中科",
+      "p": 21780,
+      "zdp": 10.0,
+      "amount": 92394654,
+      "ltsz": 5144320130.400001,
+      "tshare": 5559776113.320001,
+      "hs": 1.8150997161865234,
+      "lbc": 1,
+      "fbt": 93112,
+      "lbt": 93124,
+      "fund": 46814607,
+      "zbc": 1,
       "hybk": "通用设备",
       "zttj": {
         "days": 1,
@@ -5150,63 +253,1071 @@
       }
     },
     {
-      "c": "002474",
+      "c": "002439",
       "m": 0,
-      "n": "榕基软件",
-      "p": 6940,
-      "zdp": 9.984151840209961,
-      "amount": 931463440,
-      "ltsz": 3728344498.0800004,
-      "tshare": 4318068000.0,
-      "hs": 27.27128028869629,
-      "lbc": 2,
-      "fbt": 141242,
-      "lbt": 141242,
-      "fund": 36606813,
-      "zbc": 0,
-      "hybk": "IT服务Ⅱ",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "603976",
-      "m": 1,
-      "n": "正川股份",
-      "p": 22000,
+      "n": "启明星辰",
+      "p": 19360,
       "zdp": 10.0,
-      "amount": 214946970,
-      "ltsz": 3775519638.0,
-      "tshare": 3775519638.0,
-      "hs": 6.13292121887207,
+      "amount": 1621225488,
+      "ltsz": 14104895154.24,
+      "tshare": 23452708026.88,
+      "hs": 11.865358352661133,
       "lbc": 1,
-      "fbt": 142615,
-      "lbt": 142615,
-      "fund": 8146600,
+      "fbt": 93251,
+      "lbt": 93251,
+      "fund": 250505002,
       "zbc": 0,
-      "hybk": "医疗器械",
+      "hybk": "软件开发",
       "zttj": {
         "days": 3,
         "ct": 2
       }
     },
     {
-      "c": "301190",
+      "c": "000032",
       "m": 0,
-      "n": "善水科技",
-      "p": 30680,
-      "zdp": 19.984357833862305,
-      "amount": 829170592,
-      "ltsz": 5579280720.0,
-      "tshare": 6585047820.0,
-      "hs": 16.07093620300293,
+      "n": "深桑达Ａ",
+      "p": 11810,
+      "zdp": 9.962756156921387,
+      "amount": 1051622272,
+      "ltsz": 14351267662.91,
+      "tshare": 14351267674.720001,
+      "hs": 7.476222991943359,
       "lbc": 1,
-      "fbt": 144809,
-      "lbt": 144809,
-      "fund": 85419071,
+      "fbt": 93303,
+      "lbt": 103730,
+      "fund": 34031696,
+      "zbc": 1,
+      "hybk": "专业工程",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "300996",
+      "m": 0,
+      "n": "普联软件",
+      "p": 11580,
+      "zdp": 20.0,
+      "amount": 364006752,
+      "ltsz": 3857112384.18,
+      "tshare": 4583350289.28,
+      "hs": 9.817734718322754,
+      "lbc": 1,
+      "fbt": 93436,
+      "lbt": 93436,
+      "fund": 73771003,
       "zbc": 0,
-      "hybk": "化学原料",
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002829",
+      "m": 0,
+      "n": "星网宇达",
+      "p": 13350,
+      "zdp": 9.967050552368164,
+      "amount": 55987788,
+      "ltsz": 2011494669.3,
+      "tshare": 2774255409.9,
+      "hs": 2.8276190757751465,
+      "lbc": 1,
+      "fbt": 93542,
+      "lbt": 93542,
+      "fund": 14319210,
+      "zbc": 0,
+      "hybk": "航天装备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002935",
+      "m": 0,
+      "n": "天奥电子",
+      "p": 15590,
+      "zdp": 10.021171569824219,
+      "amount": 260095972,
+      "ltsz": 6471266865.97,
+      "tshare": 6576441698.559999,
+      "hs": 4.087916374206543,
+      "lbc": 1,
+      "fbt": 93648,
+      "lbt": 95948,
+      "fund": 44781978,
+      "zbc": 1,
+      "hybk": "军工电子",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002212",
+      "m": 0,
+      "n": "天融信",
+      "p": 10250,
+      "zdp": 9.978541374206543,
+      "amount": 2276713056,
+      "ltsz": 11960204125.75,
+      "tshare": 12089402188.0,
+      "hs": 19.83814239501953,
+      "lbc": 4,
+      "fbt": 93739,
+      "lbt": 93739,
+      "fund": 348137785,
+      "zbc": 0,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 10,
+        "ct": 6
+      }
+    },
+    {
+      "c": "003029",
+      "m": 0,
+      "n": "吉大正元",
+      "p": 25960,
+      "zdp": 10.0,
+      "amount": 897114608,
+      "ltsz": 4558135666.4800005,
+      "tshare": 5026381092.92,
+      "hs": 20.145713806152344,
+      "lbc": 1,
+      "fbt": 93933,
+      "lbt": 100821,
+      "fund": 60842659,
+      "zbc": 3,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "688561",
+      "m": 1,
+      "n": "奇安信-U",
+      "p": 37620,
+      "zdp": 20.0,
+      "amount": 2385675696,
+      "ltsz": 25666347514.5,
+      "tshare": 25666347326.399998,
+      "hs": 9.598932266235352,
+      "lbc": 1,
+      "fbt": 94103,
+      "lbt": 141745,
+      "fund": 48339668,
+      "zbc": 4,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "300779",
+      "m": 0,
+      "n": "惠城环保",
+      "p": 26990,
+      "zdp": 20.008893966674805,
+      "amount": 390368528,
+      "ltsz": 6522226156.67,
+      "tshare": 8024534656.959999,
+      "hs": 6.308282375335693,
+      "lbc": 1,
+      "fbt": 94424,
+      "lbt": 94424,
+      "fund": 218923069,
+      "zbc": 0,
+      "hybk": "环境治理",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002708",
+      "m": 0,
+      "n": "光洋股份",
+      "p": 30380,
+      "zdp": 9.992758750915527,
+      "amount": 1482878480,
+      "ltsz": 16336393826.619999,
+      "tshare": 17076536267.84,
+      "hs": 9.277302742004395,
+      "lbc": 1,
+      "fbt": 94645,
+      "lbt": 102406,
+      "fund": 93950150,
+      "zbc": 3,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 4,
+        "ct": 2
+      }
+    },
+    {
+      "c": "603370",
+      "m": 1,
+      "n": "华新精科",
+      "p": 30920,
+      "zdp": 9.996442794799805,
+      "amount": 373965520,
+      "ltsz": 2611308496.76,
+      "tshare": 5409454000.0,
+      "hs": 14.532955169677734,
+      "lbc": 1,
+      "fbt": 94848,
+      "lbt": 102900,
+      "fund": 20853221,
+      "zbc": 4,
+      "hybk": "电机Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002520",
+      "m": 0,
+      "n": "日发精机",
+      "p": 8720,
+      "zdp": 9.96216869354248,
+      "amount": 1181830128,
+      "ltsz": 6150418051.120001,
+      "tshare": 6542137864.96,
+      "hs": 20.155550003051758,
+      "lbc": 2,
+      "fbt": 95051,
+      "lbt": 95051,
+      "fund": 64351856,
+      "zbc": 0,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "002048",
+      "m": 0,
+      "n": "宁波华翔",
+      "p": 21310,
+      "zdp": 10.015487670898438,
+      "amount": 688140336,
+      "ltsz": 15091109988.019999,
+      "tshare": 17308010299.68,
+      "hs": 4.694205284118652,
+      "lbc": 1,
+      "fbt": 95118,
+      "lbt": 95118,
+      "fund": 44923270,
+      "zbc": 0,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "601858",
+      "m": 1,
+      "n": "中国科传",
+      "p": 18380,
+      "zdp": 9.99401569366455,
+      "amount": 455401424,
+      "ltsz": 14529390000.0,
+      "tshare": 14529390000.0,
+      "hs": 3.191801071166992,
+      "lbc": 1,
+      "fbt": 95527,
+      "lbt": 105357,
+      "fund": 66320554,
+      "zbc": 1,
+      "hybk": "出版",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002491",
+      "m": 0,
+      "n": "通鼎互联",
+      "p": 13540,
+      "zdp": 9.991876602172852,
+      "amount": 1820055216,
+      "ltsz": 15929387497.839998,
+      "tshare": 16654125475.839998,
+      "hs": 11.877229690551758,
+      "lbc": 2,
+      "fbt": 95557,
+      "lbt": 95557,
+      "fund": 122298276,
+      "zbc": 0,
+      "hybk": "通信设备",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "002396",
+      "m": 0,
+      "n": "星网锐捷",
+      "p": 26290,
+      "zdp": 10.0,
+      "amount": 1976671024,
+      "ltsz": 19912443136.739998,
+      "tshare": 19912443084.16,
+      "hs": 10.082809448242188,
+      "lbc": 1,
+      "fbt": 95612,
+      "lbt": 101806,
+      "fund": 140175913,
+      "zbc": 1,
+      "hybk": "通信设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "600665",
+      "m": 1,
+      "n": "天地源",
+      "p": 2790,
+      "zdp": 9.842519760131836,
+      "amount": 77205253,
+      "ltsz": 2410901833.59,
+      "tshare": 2410901853.12,
+      "hs": 3.3432106971740723,
+      "lbc": 2,
+      "fbt": 100313,
+      "lbt": 100313,
+      "fund": 14370678,
+      "zbc": 0,
+      "hybk": "房地产开",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "600706",
+      "m": 1,
+      "n": "曲江文旅",
+      "p": 6220,
+      "zdp": 10.088496208190918,
+      "amount": 181731889,
+      "ltsz": 1580067750.7,
+      "tshare": 1586471862.7,
+      "hs": 11.763365745544434,
+      "lbc": 1,
+      "fbt": 100611,
+      "lbt": 130229,
+      "fund": 29517010,
+      "zbc": 5,
+      "hybk": "旅游及景",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002197",
+      "m": 0,
+      "n": "证通电子",
+      "p": 8580,
+      "zdp": 10.0,
+      "amount": 1268903376,
+      "ltsz": 4581720102.96,
+      "tshare": 5271233922.24,
+      "hs": 28.54981231689453,
+      "lbc": 1,
+      "fbt": 101203,
+      "lbt": 101203,
+      "fund": 35747712,
+      "zbc": 0,
+      "hybk": "IT服务Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603926",
+      "m": 1,
+      "n": "铁流股份",
+      "p": 31710,
+      "zdp": 9.989593505859375,
+      "amount": 773959840,
+      "ltsz": 7319892354.81,
+      "tshare": 7388005434.81,
+      "hs": 10.864413261413574,
+      "lbc": 1,
+      "fbt": 101332,
+      "lbt": 142929,
+      "fund": 44175201,
+      "zbc": 2,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 4,
+        "ct": 2
+      }
+    },
+    {
+      "c": "002553",
+      "m": 0,
+      "n": "南方精工",
+      "p": 16410,
+      "zdp": 9.986595153808594,
+      "amount": 802334016,
+      "ltsz": 4204400175.9900002,
+      "tshare": 5799452061.12,
+      "hs": 19.44944953918457,
+      "lbc": 1,
+      "fbt": 101333,
+      "lbt": 111142,
+      "fund": 54959223,
+      "zbc": 2,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603496",
+      "m": 1,
+      "n": "恒为科技",
+      "p": 21290,
+      "zdp": 10.025839805603027,
+      "amount": 360964080,
+      "ltsz": 6817254783.469999,
+      "tshare": 6817254889.92,
+      "hs": 5.417069435119629,
+      "lbc": 1,
+      "fbt": 102855,
+      "lbt": 103801,
+      "fund": 55904474,
+      "zbc": 1,
+      "hybk": "计算机设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002657",
+      "m": 0,
+      "n": "中科金财",
+      "p": 15730,
+      "zdp": 10.0,
+      "amount": 502113312,
+      "ltsz": 5287284631.2,
+      "tshare": 5337407961.6,
+      "hs": 9.753971099853516,
+      "lbc": 1,
+      "fbt": 102912,
+      "lbt": 102912,
+      "fund": 48530101,
+      "zbc": 0,
+      "hybk": "IT服务Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000590",
+      "m": 0,
+      "n": "古汉医药",
+      "p": 7340,
+      "zdp": 10.044978141784668,
+      "amount": 64578735,
+      "ltsz": 1756836538.18,
+      "tshare": 1757719099.78,
+      "hs": 3.8062360286712646,
+      "lbc": 1,
+      "fbt": 103033,
+      "lbt": 103033,
+      "fund": 11838208,
+      "zbc": 0,
+      "hybk": "中药Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "003004",
+      "m": 0,
+      "n": "声迅股份",
+      "p": 41050,
+      "zdp": 9.994641304016113,
+      "amount": 210585567,
+      "ltsz": 2778838248.45,
+      "tshare": 3360558824.7,
+      "hs": 7.735874652862549,
+      "lbc": 1,
+      "fbt": 103803,
+      "lbt": 140936,
+      "fund": 6752725,
+      "zbc": 5,
+      "hybk": "计算机设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "688060",
+      "m": 1,
+      "n": "云涌科技",
+      "p": 37130,
+      "zdp": 20.0064640045166,
+      "amount": 63918976,
+      "ltsz": 2234881730.6400003,
+      "tshare": 2234881730.6400003,
+      "hs": 3.0137033462524414,
+      "lbc": 1,
+      "fbt": 104240,
+      "lbt": 104240,
+      "fund": 20453580,
+      "zbc": 0,
+      "hybk": "计算机设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002735",
+      "m": 0,
+      "n": "王子新材",
+      "p": 10760,
+      "zdp": 10.0204496383667,
+      "amount": 294609312,
+      "ltsz": 3067238509.16,
+      "tshare": 4037736827.52,
+      "hs": 9.917490005493164,
+      "lbc": 1,
+      "fbt": 104500,
+      "lbt": 130133,
+      "fund": 28309204,
+      "zbc": 1,
+      "hybk": "包装印刷",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002072",
+      "m": 0,
+      "n": "凯瑞德",
+      "p": 5190,
+      "zdp": 9.957627296447754,
+      "amount": 75190854,
+      "ltsz": 1907490042.0000002,
+      "tshare": 1908259200.0000002,
+      "hs": 4.075744152069092,
+      "lbc": 1,
+      "fbt": 104948,
+      "lbt": 105018,
+      "fund": 145793328,
+      "zbc": 1,
+      "hybk": "贸易Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000837",
+      "m": 0,
+      "n": "秦川机床",
+      "p": 16080,
+      "zdp": 9.986320495605469,
+      "amount": 3876835360,
+      "ltsz": 16199023950.96,
+      "tshare": 16452185107.199999,
+      "hs": 25.24604034423828,
+      "lbc": 2,
+      "fbt": 105000,
+      "lbt": 143233,
+      "fund": 41850724,
+      "zbc": 22,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 4,
+        "ct": 3
+      }
+    },
+    {
+      "c": "603166",
+      "m": 1,
+      "n": "福达股份",
+      "p": 12900,
+      "zdp": 9.974424362182617,
+      "amount": 402923072,
+      "ltsz": 8291612397.900001,
+      "tshare": 8320121462.400001,
+      "hs": 4.990009307861328,
+      "lbc": 1,
+      "fbt": 105956,
+      "lbt": 130138,
+      "fund": 103895310,
+      "zbc": 1,
+      "hybk": "汽车零部",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "002989",
+      "m": 0,
+      "n": "中天精装",
+      "p": 17050,
+      "zdp": 10.0,
+      "amount": 103484918,
+      "ltsz": 3373091728.6,
+      "tshare": 3437579091.1000004,
+      "hs": 3.1483259201049805,
+      "lbc": 1,
+      "fbt": 110703,
+      "lbt": 140809,
+      "fund": 12703955,
+      "zbc": 2,
+      "hybk": "装修装饰",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "600271",
+      "m": 1,
+      "n": "航天信息",
+      "p": 7660,
+      "zdp": 10.05747127532959,
+      "amount": 567493120,
+      "ltsz": 14193096327.08,
+      "tshare": 14193096342.4,
+      "hs": 4.142045974731445,
+      "lbc": 1,
+      "fbt": 111012,
+      "lbt": 111012,
+      "fund": 62375425,
+      "zbc": 0,
+      "hybk": "IT服务Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "688244",
+      "m": 1,
+      "n": "永信至诚",
+      "p": 19070,
+      "zdp": 20.01258659362793,
+      "amount": 339959792,
+      "ltsz": 2878836167.33,
+      "tshare": 2878836167.33,
+      "hs": 12.920987129211426,
+      "lbc": 1,
+      "fbt": 111110,
+      "lbt": 111110,
+      "fund": 12466631,
+      "zbc": 0,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000066",
+      "m": 0,
+      "n": "中国长城",
+      "p": 13320,
+      "zdp": 9.991743087768555,
+      "amount": 2652088288,
+      "ltsz": 42964856642.16,
+      "tshare": 42967643852.16,
+      "hs": 6.371918678283691,
+      "lbc": 1,
+      "fbt": 111200,
+      "lbt": 135830,
+      "fund": 167770674,
+      "zbc": 1,
+      "hybk": "计算机设",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "605288",
+      "m": 1,
+      "n": "凯迪股份",
+      "p": 63350,
+      "zdp": 10.00173568725586,
+      "amount": 236527897,
+      "ltsz": 6225941517.95,
+      "tshare": 6263409495.35,
+      "hs": 3.9267804622650146,
+      "lbc": 1,
+      "fbt": 112723,
+      "lbt": 112723,
+      "fund": 34144636,
+      "zbc": 0,
+      "hybk": "自动化设",
+      "zttj": {
+        "days": 4,
+        "ct": 2
+      }
+    },
+    {
+      "c": "605398",
+      "m": 1,
+      "n": "新炬网络",
+      "p": 21080,
+      "zdp": 10.02087688446045,
+      "amount": 125279825,
+      "ltsz": 3430061269.3199997,
+      "tshare": 3430061269.3199997,
+      "hs": 3.76694655418396,
+      "lbc": 1,
+      "fbt": 130009,
+      "lbt": 132215,
+      "fund": 4103053,
+      "zbc": 1,
+      "hybk": "IT服务Ⅱ",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "003023",
+      "m": 0,
+      "n": "彩虹集团",
+      "p": 21400,
+      "zdp": 10.025707244873047,
+      "amount": 76763641,
+      "ltsz": 2249658179.6,
+      "tshare": 2254310240.0,
+      "hs": 3.504577875137329,
+      "lbc": 1,
+      "fbt": 131024,
+      "lbt": 131024,
+      "fund": 23253240,
+      "zbc": 0,
+      "hybk": "小家电",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603897",
+      "m": 1,
+      "n": "长城科技",
+      "p": 26650,
+      "zdp": 9.987618446350098,
+      "amount": 354772112,
+      "ltsz": 5501510898.65,
+      "tshare": 5501510898.65,
+      "hs": 6.62142276763916,
+      "lbc": 1,
+      "fbt": 131444,
+      "lbt": 133526,
+      "fund": 46773415,
+      "zbc": 1,
+      "hybk": "电网设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603065",
+      "m": 1,
+      "n": "宿迁联盛",
+      "p": 10910,
+      "zdp": 9.979839324951172,
+      "amount": 89327140,
+      "ltsz": 4570936210.52,
+      "tshare": 4570936166.88,
+      "hs": 2.0633816719055176,
+      "lbc": 1,
+      "fbt": 131837,
+      "lbt": 131837,
+      "fund": 14038988,
+      "zbc": 0,
+      "hybk": "化学制品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000888",
+      "m": 0,
+      "n": "峨眉山Ａ",
+      "p": 23380,
+      "zdp": 10.023529052734375,
+      "amount": 2909324160,
+      "ltsz": 12319228324.76,
+      "tshare": 12319228371.519999,
+      "hs": 24.69891357421875,
+      "lbc": 1,
+      "fbt": 132024,
+      "lbt": 143718,
+      "fund": 81117798,
+      "zbc": 5,
+      "hybk": "旅游及景",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "300521",
+      "m": 0,
+      "n": "爱司凯",
+      "p": 19720,
+      "zdp": 20.02434539794922,
+      "amount": 140782178,
+      "ltsz": 2913235600.0,
+      "tshare": 2952675600.0,
+      "hs": 5.106925010681152,
+      "lbc": 1,
+      "fbt": 133409,
+      "lbt": 133639,
+      "fund": 15052276,
+      "zbc": 1,
+      "hybk": "专用设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "603270",
+      "m": 1,
+      "n": "金帝股份",
+      "p": 36150,
+      "zdp": 10.01217269897461,
+      "amount": 700463616,
+      "ltsz": 3749357512.0499997,
+      "tshare": 7920706012.049999,
+      "hs": 19.782121658325195,
+      "lbc": 1,
+      "fbt": 133557,
+      "lbt": 134127,
+      "fund": 20160855,
+      "zbc": 1,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 4,
+        "ct": 2
+      }
+    },
+    {
+      "c": "605188",
+      "m": 1,
+      "n": "国光连锁",
+      "p": 10910,
+      "zdp": 9.979839324951172,
+      "amount": 219190673,
+      "ltsz": 5549900635.0,
+      "tshare": 5549900591.36,
+      "hs": 4.192915916442871,
+      "lbc": 1,
+      "fbt": 134212,
+      "lbt": 134212,
+      "fund": 25618862,
+      "zbc": 0,
+      "hybk": "一般零售",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "605179",
+      "m": 1,
+      "n": "一鸣食品",
+      "p": 26050,
+      "zdp": 10.008445739746094,
+      "amount": 832785168,
+      "ltsz": 10446050000.0,
+      "tshare": 10446050000.0,
+      "hs": 8.356268882751465,
+      "lbc": 1,
+      "fbt": 134900,
+      "lbt": 141012,
+      "fund": 76368180,
+      "zbc": 1,
+      "hybk": "饮料乳品",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "000402",
+      "m": 0,
+      "n": "金 融 街",
+      "p": 1680,
+      "zdp": 9.803921699523926,
+      "amount": 265495944,
+      "ltsz": 5020960848.96,
+      "tshare": 5021402238.72,
+      "hs": 5.663561820983887,
+      "lbc": 1,
+      "fbt": 135036,
+      "lbt": 135036,
+      "fund": 18361667,
+      "zbc": 0,
+      "hybk": "房地产开",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "601579",
+      "m": 1,
+      "n": "会稽山",
+      "p": 23420,
+      "zdp": 10.0046968460083,
+      "amount": 594881472,
+      "ltsz": 11229033038.78,
+      "tshare": 11229033015.36,
+      "hs": 5.5681471824646,
+      "lbc": 1,
+      "fbt": 141112,
+      "lbt": 141112,
+      "fund": 56322758,
+      "zbc": 0,
+      "hybk": "非白酒",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "688651",
+      "m": 1,
+      "n": "盛邦安全",
+      "p": 36840,
+      "zdp": 20.0,
+      "amount": 644459968,
+      "ltsz": 1732144998.8400002,
+      "tshare": 3775840646.4000006,
+      "hs": 40.91579055786133,
+      "lbc": 1,
+      "fbt": 142240,
+      "lbt": 142240,
+      "fund": 1456874,
+      "zbc": 0,
+      "hybk": "软件开发",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "600444",
+      "m": 1,
+      "n": "国机通用",
+      "p": 15240,
+      "zdp": 10.036101341247559,
+      "amount": 218266866,
+      "ltsz": 2231470243.68,
+      "tshare": 2231470243.68,
+      "hs": 10.103560447692871,
+      "lbc": 1,
+      "fbt": 144454,
+      "lbt": 144454,
+      "fund": 36504372,
+      "zbc": 0,
+      "hybk": "专用设备",
+      "zttj": {
+        "days": 1,
+        "ct": 1
+      }
+    },
+    {
+      "c": "003033",
+      "m": 0,
+      "n": "征和工业",
+      "p": 87450,
+      "zdp": 10.0,
+      "amount": 365092608,
+      "ltsz": 7080908528.1,
+      "tshare": 7149037500.0,
+      "hs": 5.4040374755859375,
+      "lbc": 1,
+      "fbt": 144700,
+      "lbt": 144700,
+      "fund": 19387665,
+      "zbc": 0,
+      "hybk": "摩托车及",
+      "zttj": {
+        "days": 4,
+        "ct": 2
+      }
+    },
+    {
+      "c": "000795",
+      "m": 0,
+      "n": "英洛华",
+      "p": 11690,
+      "zdp": 9.97177791595459,
+      "amount": 2458237472,
+      "ltsz": 13048951125.63,
+      "tshare": 13048970916.8,
+      "hs": 20.66139793395996,
+      "lbc": 1,
+      "fbt": 145121,
+      "lbt": 145121,
+      "fund": 58995011,
+      "zbc": 0,
+      "hybk": "金属新材",
+      "zttj": {
+        "days": 6,
+        "ct": 3
+      }
+    },
+    {
+      "c": "301288",
+      "m": 0,
+      "n": "清研环境",
+      "p": 21100,
+      "zdp": 20.02275276184082,
+      "amount": 148657149,
+      "ltsz": 1648113003.1000001,
+      "tshare": 2279011000.0,
+      "hs": 9.801944732666016,
+      "lbc": 1,
+      "fbt": 150000,
+      "lbt": 150000,
+      "fund": 7406880,
+      "zbc": 0,
+      "hybk": "环保设备",
       "zttj": {
         "days": 1,
         "ct": 1
@@ -5215,19 +1326,40 @@
   ],
   "zb_pool": [
     {
-      "c": "603400",
+      "c": "600135",
       "m": 1,
-      "n": "华之杰",
-      "p": 33320,
-      "ztp": 35160,
-      "zdp": 4.255319118499756,
-      "amount": 219001363,
-      "ltsz": 1207186099.0,
-      "tshare": 4325938099.0,
-      "hs": 17.999082565307617,
-      "fbt": 93040,
+      "n": "乐凯胶片",
+      "p": 7600,
+      "ztp": 7850,
+      "zdp": 6.442577362060547,
+      "amount": 550295344,
+      "ltsz": 4205133952.3999996,
+      "tshare": 4205133990.3999996,
+      "hs": 12.945988655090332,
+      "fbt": 92500,
+      "zbc": 3,
+      "zf": 8.543417930603027,
+      "zs": 0.0,
+      "zttj": {
+        "days": 2,
+        "ct": 1
+      },
+      "hybk": "塑料"
+    },
+    {
+      "c": "605060",
+      "m": 1,
+      "n": "联德股份",
+      "p": 29730,
+      "ztp": 31110,
+      "zdp": 5.127298355102539,
+      "amount": 224638162,
+      "ltsz": 7116662750.400001,
+      "tshare": 7152502860.0,
+      "hs": 3.130359411239624,
+      "fbt": 93230,
       "zbc": 1,
-      "zf": 8.291614532470703,
+      "zf": 10.007072448730469,
       "zs": 0.0,
       "zttj": {
         "days": 0,
@@ -5236,187 +1368,19 @@
       "hybk": "通用设备"
     },
     {
-      "c": "603906",
-      "m": 1,
-      "n": "龙蟠科技",
-      "p": 15940,
-      "ztp": 16400,
-      "zdp": 6.908114910125732,
-      "amount": 2370999968,
-      "ltsz": 10458423781.64,
-      "tshare": 12610323749.76,
-      "hs": 22.40148162841797,
-      "fbt": 93108,
-      "zbc": 3,
-      "zf": 5.9691481590271,
-      "zs": 0.0,
-      "zttj": {
-        "days": 2,
-        "ct": 1
-      },
-      "hybk": "电池"
-    },
-    {
-      "c": "600293",
-      "m": 1,
-      "n": "三峡新材",
-      "p": 3380,
-      "ztp": 3660,
-      "zdp": 1.5015015602111816,
-      "amount": 959431920,
-      "ltsz": 3921290255.48,
-      "tshare": 3921290235.2,
-      "hs": 23.447195053100586,
-      "fbt": 93321,
-      "zbc": 2,
-      "zf": 9.909910202026367,
-      "zs": 0.0,
-      "zttj": {
-        "days": 3,
-        "ct": 2
-      },
-      "hybk": "玻璃玻纤"
-    },
-    {
-      "c": "002058",
+      "c": "002987",
       "m": 0,
-      "n": "紫竹高科",
-      "p": 23400,
-      "ztp": 24810,
-      "zdp": 3.7694015502929688,
-      "amount": 601553520,
-      "ltsz": 3354760468.7999997,
-      "tshare": 3356690968.7999997,
-      "hs": 17.610977172851562,
-      "fbt": 93515,
-      "zbc": 2,
-      "zf": 13.791574478149414,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "电池"
-    },
-    {
-      "c": "603112",
-      "m": 1,
-      "n": "华翔股份",
-      "p": 25850,
-      "ztp": 27890,
-      "zdp": 1.9723865985870361,
-      "amount": 1052133344,
-      "ltsz": 13819779241.400002,
-      "tshare": 13958202579.2,
-      "hs": 7.467999458312988,
-      "fbt": 93653,
+      "n": "京北方",
+      "p": 12870,
+      "ztp": 13460,
+      "zdp": 5.147058963775635,
+      "amount": 1047853744,
+      "ltsz": 13049219035.71,
+      "tshare": 13390682722.56,
+      "hs": 7.989116191864014,
+      "fbt": 93542,
       "zbc": 1,
-      "zf": 9.625246047973633,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "家电零部"
-    },
-    {
-      "c": "301560",
-      "m": 0,
-      "n": "众捷股份",
-      "p": 30800,
-      "ztp": 30800,
-      "zdp": 19.984418869018555,
-      "amount": 340775168,
-      "ltsz": 1799705600.0,
-      "tshare": 3745280000.0,
-      "hs": 19.52939224243164,
-      "fbt": 93930,
-      "zbc": 2,
-      "zf": 16.556291580200195,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "汽车零部"
-    },
-    {
-      "c": "002868",
-      "m": 0,
-      "n": "绿康生化",
-      "p": 20350,
-      "ztp": 21980,
-      "zdp": 1.8518518209457397,
-      "amount": 156671432,
-      "ltsz": 2186266047.3500004,
-      "tshare": 3162712282.9500003,
-      "hs": 6.989717960357666,
-      "fbt": 94339,
-      "zbc": 1,
-      "zf": 11.41141128540039,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "动物保健"
-    },
-    {
-      "c": "000913",
-      "m": 0,
-      "n": "钱江摩托",
-      "p": 11470,
-      "ztp": 11880,
-      "zdp": 6.2037034034729,
-      "amount": 239627641,
-      "ltsz": 5997273020.0,
-      "tshare": 6037934261.76,
-      "hs": 3.9596378803253174,
-      "fbt": 100039,
-      "zbc": 1,
-      "zf": 10.740740776062012,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "摩托车及"
-    },
-    {
-      "c": "002403",
-      "m": 0,
-      "n": "爱仕达",
-      "p": 9960,
-      "ztp": 10640,
-      "zdp": 2.9989657402038574,
-      "amount": 253788672,
-      "ltsz": 2959728081.84,
-      "tshare": 3392760216.9600005,
-      "hs": 8.472972869873047,
-      "fbt": 100533,
-      "zbc": 1,
-      "zf": 13.857290267944336,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "小家电"
-    },
-    {
-      "c": "688152",
-      "m": 1,
-      "n": "麒麟信安",
-      "p": 37480,
-      "ztp": 39580,
-      "zdp": 13.644632339477539,
-      "amount": 513025248,
-      "ltsz": 3819139888.4799995,
-      "tshare": 3819139888.4799995,
-      "hs": 13.57955265045166,
-      "fbt": 101610,
-      "zbc": 1,
-      "zf": 21.49787712097168,
+      "zf": 12.826797485351562,
       "zs": 0.0,
       "zttj": {
         "days": 0,
@@ -5425,61 +1389,61 @@
       "hybk": "软件开发"
     },
     {
-      "c": "603690",
+      "c": "603350",
       "m": 1,
-      "n": "至纯科技",
-      "p": 18900,
-      "ztp": 19440,
-      "zdp": 6.96095085144043,
-      "amount": 1016211136,
-      "ltsz": 7238024324.999999,
-      "tshare": 7238024438.4,
-      "hs": 14.135497093200684,
-      "fbt": 102102,
-      "zbc": 2,
-      "zf": 12.620260238647461,
+      "n": "安乃达",
+      "p": 25980,
+      "ztp": 27160,
+      "zdp": 5.22478723526001,
+      "amount": 133694952,
+      "ltsz": 1146354510.0,
+      "tshare": 3024318810.0,
+      "hs": 11.46776008605957,
+      "fbt": 95106,
+      "zbc": 4,
+      "zf": 10.125556945800781,
       "zs": 0.0,
       "zttj": {
         "days": 0,
         "ct": 0
       },
-      "hybk": "半导体"
+      "hybk": "电机Ⅱ"
     },
     {
-      "c": "688257",
+      "c": "603112",
       "m": 1,
-      "n": "新锐股份",
-      "p": 31820,
-      "ztp": 33040,
-      "zdp": 15.583001136779785,
-      "amount": 1641641600,
-      "ltsz": 11304477537.78,
-      "tshare": 12129279971.2,
-      "hs": 14.733329772949219,
-      "fbt": 102508,
-      "zbc": 2,
-      "zf": 21.649110794067383,
-      "zs": 0.0,
-      "zttj": {
-        "days": 0,
-        "ct": 0
-      },
-      "hybk": "通用设备"
-    },
-    {
-      "c": "601869",
-      "m": 1,
-      "n": "长飞光纤",
-      "p": 224750,
-      "ztp": 229780,
-      "zdp": 7.592512607574463,
-      "amount": 2436441744,
-      "ltsz": 91324536071.5,
-      "tshare": 186071672124.0,
-      "hs": 2.705209493637085,
-      "fbt": 102550,
+      "n": "华翔股份",
+      "p": 28430,
+      "ztp": 28440,
+      "zdp": 9.980657577514648,
+      "amount": 961929104,
+      "ltsz": 15199085373.47,
+      "tshare": 15351322991.36,
+      "hs": 6.546788692474365,
+      "fbt": 102423,
       "zbc": 1,
-      "zf": 10.42654037475586,
+      "zf": 13.191490173339844,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "家电零部"
+    },
+    {
+      "c": "603803",
+      "m": 1,
+      "n": "瑞斯康达",
+      "p": 8250,
+      "ztp": 8590,
+      "zdp": 5.633802890777588,
+      "amount": 284748640,
+      "ltsz": 3505289345.25,
+      "tshare": 3505289304.0,
+      "hs": 8.146550178527832,
+      "fbt": 103741,
+      "zbc": 1,
+      "zf": 12.03585147857666,
       "zs": 0.0,
       "zttj": {
         "days": 0,
@@ -5488,285 +1452,414 @@
       "hybk": "通信设备"
     },
     {
-      "c": "002730",
+      "c": "603809",
+      "m": 1,
+      "n": "豪能股份",
+      "p": 11230,
+      "ztp": 11280,
+      "zdp": 9.560975074768066,
+      "amount": 966010976,
+      "ltsz": 10334843302.61,
+      "tshare": 10334843224.0,
+      "hs": 9.524641036987305,
+      "fbt": 105735,
+      "zbc": 4,
+      "zf": 12.09756088256836,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "汽车零部"
+    },
+    {
+      "c": "002850",
       "m": 0,
-      "n": "电光科技",
-      "p": 13080,
-      "ztp": 13610,
-      "zdp": 5.7396931648254395,
-      "amount": 257266919,
-      "ltsz": 4526070830.4,
-      "tshare": 4736004935.04,
-      "hs": 5.6460700035095215,
-      "fbt": 104403,
-      "zbc": 1,
-      "zf": 11.802748680114746,
+      "n": "科达利",
+      "p": 169200,
+      "ztp": 169610,
+      "zdp": 9.734743118286133,
+      "amount": 1832995280,
+      "ltsz": 35485494534.0,
+      "tshare": 48458276294.399994,
+      "hs": 5.272790431976318,
+      "fbt": 110009,
+      "zbc": 4,
+      "zf": 10.86322021484375,
       "zs": 0.0,
       "zttj": {
         "days": 0,
         "ct": 0
       },
-      "hybk": "专用设备"
+      "hybk": "电池"
     },
     {
-      "c": "603270",
-      "m": 1,
-      "n": "金帝股份",
-      "p": 32860,
-      "ztp": 34170,
-      "zdp": 5.7952351570129395,
-      "amount": 630496640,
-      "ltsz": 3408129677.62,
-      "tshare": 7199845077.62,
-      "hs": 18.35675048828125,
-      "fbt": 112003,
+      "c": "920171",
+      "m": 0,
+      "n": "志晟信息",
+      "p": 14820,
+      "ztp": 15650,
+      "zdp": 23.08970069885254,
+      "amount": 198845971,
+      "ltsz": 1002305943.6,
+      "tshare": 1485456542.7,
+      "hs": 20.10350799560547,
+      "fbt": 110034,
       "zbc": 2,
-      "zf": 11.300708770751953,
-      "zs": 0.0,
+      "zf": 29.983388900756836,
+      "zs": -0.20202021300792694,
       "zttj": {
         "days": 0,
         "ct": 0
       },
-      "hybk": "通用设备"
+      "hybk": "IT服务Ⅱ"
     },
     {
-      "c": "603813",
-      "m": 1,
-      "n": "原尚股份",
-      "p": 21770,
-      "ztp": 22110,
-      "zdp": 8.308457374572754,
-      "amount": 53539230,
-      "ltsz": 2269121932.0,
-      "tshare": 2286176550.0,
-      "hs": 2.401029109954834,
-      "fbt": 143605,
+      "c": "300386",
+      "m": 0,
+      "n": "飞天诚信",
+      "p": 16080,
+      "ztp": 16810,
+      "zdp": 14.77515983581543,
+      "amount": 1436393216,
+      "ltsz": 4135899060.24,
+      "tshare": 6722147519.999999,
+      "hs": 35.43479919433594,
+      "fbt": 110136,
       "zbc": 1,
-      "zf": 11.442785263061523,
+      "zf": 23.6259822845459,
       "zs": 0.0,
       "zttj": {
         "days": 0,
         "ct": 0
       },
-      "hybk": "物流"
+      "hybk": "计算机设"
+    },
+    {
+      "c": "600198",
+      "m": 1,
+      "n": "大唐电信",
+      "p": 7050,
+      "ztp": 7300,
+      "zdp": 6.174698829650879,
+      "amount": 794578448,
+      "ltsz": 9178746118.199999,
+      "tshare": 9190404928.8,
+      "hs": 8.587324142456055,
+      "fbt": 111618,
+      "zbc": 1,
+      "zf": 11.59638500213623,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "半导体"
+    },
+    {
+      "c": "000710",
+      "m": 0,
+      "n": "贝瑞基因",
+      "p": 8330,
+      "ztp": 8500,
+      "zdp": 7.761966228485107,
+      "amount": 378533568,
+      "ltsz": 2794942892.14,
+      "tshare": 2944833861.76,
+      "hs": 13.692069053649902,
+      "fbt": 111912,
+      "zbc": 5,
+      "zf": 10.349288940429688,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "医疗服务"
+    },
+    {
+      "c": "301191",
+      "m": 0,
+      "n": "菲菱科思",
+      "p": 65170,
+      "ztp": 67500,
+      "zdp": 15.857778549194336,
+      "amount": 575629376,
+      "ltsz": 4761172524.78,
+      "tshare": 6314782703.6,
+      "hs": 12.4093599319458,
+      "fbt": 130351,
+      "zbc": 4,
+      "zf": 20.177776336669922,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "通信设备"
+    },
+    {
+      "c": "000938",
+      "m": 0,
+      "n": "紫光股份",
+      "p": 24260,
+      "ztp": 24900,
+      "zdp": 7.155477046966553,
+      "amount": 4507731456,
+      "ltsz": 69385363071.24,
+      "tshare": 69385537694.72,
+      "hs": 6.534413814544678,
+      "fbt": 130924,
+      "zbc": 1,
+      "zf": 9.893993377685547,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "IT服务Ⅱ"
+    },
+    {
+      "c": "002674",
+      "m": 0,
+      "n": "兴业科技",
+      "p": 16210,
+      "ztp": 16730,
+      "zdp": 6.574621677398682,
+      "amount": 212793795,
+      "ltsz": 4742456798.92,
+      "tshare": 4790880802.240001,
+      "hs": 4.522707939147949,
+      "fbt": 132624,
+      "zbc": 1,
+      "zf": 10.38790225982666,
+      "zs": 0.0,
+      "zttj": {
+        "days": 0,
+        "ct": 0
+      },
+      "hybk": "纺织制造"
     }
   ],
   "dt_pool": [],
   "hy_counter": {
-    "软件开发": 1,
-    "塑料": 2,
-    "多元金融": 1,
-    "通用设备": 4,
-    "房地产开": 1,
-    "化学制品": 1,
-    "电池": 3,
-    "消费电子": 2,
-    "环境治理": 1,
-    "化学制药": 1,
-    "环保设备": 1,
-    "专用设备": 4,
-    "玻璃玻纤": 1,
-    "电力": 2,
-    "其他电源": 1,
-    "种植业": 1,
-    "元件": 1,
-    "装修装饰": 1,
-    "航空装备": 1,
-    "IT服务Ⅱ": 2,
-    "电子化学": 2,
-    "通信设备": 3,
-    "非金属材": 1,
+    "计算机设": 5,
+    "汽车零部": 7,
     "服装家纺": 1,
-    "装修建材": 1,
-    "造纸": 1,
-    "风电设备": 1,
-    "医疗器械": 1,
-    "化学原料": 1
+    "通信设备": 3,
+    "酒店餐饮": 1,
+    "专用设备": 3,
+    "消费电子": 1,
+    "通用设备": 4,
+    "软件开发": 7,
+    "专业工程": 1,
+    "航天装备": 1,
+    "军工电子": 1,
+    "环境治理": 1,
+    "电机Ⅱ": 1,
+    "出版": 1,
+    "房地产开": 2,
+    "旅游及景": 2,
+    "IT服务Ⅱ": 4,
+    "中药Ⅱ": 1,
+    "包装印刷": 1,
+    "贸易Ⅱ": 1,
+    "装修装饰": 1,
+    "自动化设": 1,
+    "小家电": 1,
+    "电网设备": 1,
+    "化学制品": 1,
+    "一般零售": 1,
+    "饮料乳品": 1,
+    "非白酒": 1,
+    "摩托车及": 1,
+    "金属新材": 1,
+    "环保设备": 1
   },
   "leaders": [
     {
       "c": "002212",
       "m": 0,
       "n": "天融信",
-      "p": 9320,
-      "zdp": 10.035419464111328,
-      "amount": 2405814176,
-      "ltsz": 10875034385.56,
-      "tshare": 10992510087.04,
-      "hs": 22.278278350830078,
-      "lbc": 3,
-      "fbt": 92500,
-      "lbt": 94221,
-      "fund": 236143477,
-      "zbc": 3,
+      "p": 10250,
+      "zdp": 9.978541374206543,
+      "amount": 2276713056,
+      "ltsz": 11960204125.75,
+      "tshare": 12089402188.0,
+      "hs": 19.83814239501953,
+      "lbc": 4,
+      "fbt": 93739,
+      "lbt": 93739,
+      "fund": 348137785,
+      "zbc": 0,
       "hybk": "软件开发",
       "zttj": {
-        "days": 9,
-        "ct": 5
+        "days": 10,
+        "ct": 6
       }
     },
     {
-      "c": "002474",
+      "c": "000837",
       "m": 0,
-      "n": "榕基软件",
-      "p": 6940,
-      "zdp": 9.984151840209961,
-      "amount": 931463440,
-      "ltsz": 3728344498.0800004,
-      "tshare": 4318068000.0,
-      "hs": 27.27128028869629,
+      "n": "秦川机床",
+      "p": 16080,
+      "zdp": 9.986320495605469,
+      "amount": 3876835360,
+      "ltsz": 16199023950.96,
+      "tshare": 16452185107.199999,
+      "hs": 25.24604034423828,
       "lbc": 2,
-      "fbt": 141242,
-      "lbt": 141242,
-      "fund": 36606813,
-      "zbc": 0,
-      "hybk": "IT服务Ⅱ",
+      "fbt": 105000,
+      "lbt": 143233,
+      "fund": 41850724,
+      "zbc": 22,
+      "hybk": "通用设备",
       "zttj": {
-        "days": 2,
-        "ct": 2
+        "days": 4,
+        "ct": 3
       }
     },
     {
-      "c": "002235",
-      "m": 0,
-      "n": "安妮股份",
-      "p": 7990,
-      "zdp": 10.055096626281738,
-      "amount": 912462320,
-      "ltsz": 4423090632.9800005,
-      "tshare": 4630782581.12,
-      "hs": 21.96786880493164,
-      "lbc": 2,
-      "fbt": 131357,
-      "lbt": 131357,
-      "fund": 34107712,
-      "zbc": 0,
-      "hybk": "造纸",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "600868",
+      "c": "600665",
       "m": 1,
-      "n": "梅雁吉祥",
-      "p": 2890,
-      "zdp": 9.885931968688965,
-      "amount": 583470240,
-      "ltsz": 5485649682.31,
-      "tshare": 5485649662.08,
-      "hs": 10.985391616821289,
+      "n": "天地源",
+      "p": 2790,
+      "zdp": 9.842519760131836,
+      "amount": 77205253,
+      "ltsz": 2410901833.59,
+      "tshare": 2410901853.12,
+      "hs": 3.3432106971740723,
       "lbc": 2,
-      "fbt": 95327,
-      "lbt": 95327,
-      "fund": 63838597,
+      "fbt": 100313,
+      "lbt": 100313,
+      "fund": 14370678,
       "zbc": 0,
-      "hybk": "电力",
+      "hybk": "房地产开",
       "zttj": {
         "days": 2,
         "ct": 2
       }
     },
     {
-      "c": "002645",
-      "m": 0,
-      "n": "华宏科技",
-      "p": 14890,
-      "zdp": 9.970458030700684,
-      "amount": 555360816,
-      "ltsz": 10128378821.43,
-      "tshare": 11213963232.48,
-      "hs": 5.6819963455200195,
-      "lbc": 2,
-      "fbt": 93339,
-      "lbt": 93339,
-      "fund": 108373514,
-      "zbc": 0,
-      "hybk": "环境治理",
-      "zttj": {
-        "days": 2,
-        "ct": 2
-      }
-    },
-    {
-      "c": "600120",
+      "c": "603169",
       "m": 1,
-      "n": "浙江东方",
-      "p": 5250,
-      "zdp": 10.06289291381836,
-      "amount": 497375104,
-      "ltsz": 17930752833.0,
-      "tshare": 17930752812.0,
-      "hs": 2.7943308353424072,
+      "n": "兰石重装",
+      "p": 6910,
+      "zdp": 10.03184700012207,
+      "amount": 1010091664,
+      "ltsz": 9026476324.18,
+      "tshare": 9026476282.72,
+      "hs": 11.268010139465332,
       "lbc": 2,
-      "fbt": 93005,
-      "lbt": 93005,
-      "fund": 211981754,
-      "zbc": 0,
-      "hybk": "多元金融",
+      "fbt": 93015,
+      "lbt": 100242,
+      "fund": 50234684,
+      "zbc": 7,
+      "hybk": "专用设备",
       "zttj": {
         "days": 2,
         "ct": 2
       }
     },
     {
-      "c": "301190",
+      "c": "002491",
       "m": 0,
-      "n": "善水科技",
-      "p": 30680,
-      "zdp": 19.984357833862305,
-      "amount": 829170592,
-      "ltsz": 5579280720.0,
-      "tshare": 6585047820.0,
-      "hs": 16.07093620300293,
+      "n": "通鼎互联",
+      "p": 13540,
+      "zdp": 9.991876602172852,
+      "amount": 1820055216,
+      "ltsz": 15929387497.839998,
+      "tshare": 16654125475.839998,
+      "hs": 11.877229690551758,
+      "lbc": 2,
+      "fbt": 95557,
+      "lbt": 95557,
+      "fund": 122298276,
+      "zbc": 0,
+      "hybk": "通信设备",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "002520",
+      "m": 0,
+      "n": "日发精机",
+      "p": 8720,
+      "zdp": 9.96216869354248,
+      "amount": 1181830128,
+      "ltsz": 6150418051.120001,
+      "tshare": 6542137864.96,
+      "hs": 20.155550003051758,
+      "lbc": 2,
+      "fbt": 95051,
+      "lbt": 95051,
+      "fund": 64351856,
+      "zbc": 0,
+      "hybk": "通用设备",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "003016",
+      "m": 0,
+      "n": "欣贺股份",
+      "p": 6920,
+      "zdp": 10.015897750854492,
+      "amount": 161387206,
+      "ltsz": 2843309266.64,
+      "tshare": 2910009582.72,
+      "hs": 5.677263259887695,
+      "lbc": 2,
+      "fbt": 93000,
+      "lbt": 93000,
+      "fund": 242861552,
+      "zbc": 0,
+      "hybk": "服装家纺",
+      "zttj": {
+        "days": 2,
+        "ct": 2
+      }
+    },
+    {
+      "c": "301288",
+      "m": 0,
+      "n": "清研环境",
+      "p": 21100,
+      "zdp": 20.02275276184082,
+      "amount": 148657149,
+      "ltsz": 1648113003.1000001,
+      "tshare": 2279011000.0,
+      "hs": 9.801944732666016,
       "lbc": 1,
-      "fbt": 144809,
-      "lbt": 144809,
-      "fund": 85419071,
+      "fbt": 150000,
+      "lbt": 150000,
+      "fund": 7406880,
       "zbc": 0,
-      "hybk": "化学原料",
+      "hybk": "环保设备",
       "zttj": {
         "days": 1,
         "ct": 1
       }
-    },
-    {
-      "c": "603976",
-      "m": 1,
-      "n": "正川股份",
-      "p": 22000,
-      "zdp": 10.0,
-      "amount": 214946970,
-      "ltsz": 3775519638.0,
-      "tshare": 3775519638.0,
-      "hs": 6.13292121887207,
-      "lbc": 1,
-      "fbt": 142615,
-      "lbt": 142615,
-      "fund": 8146600,
-      "zbc": 0,
-      "hybk": "医疗器械",
-      "zttj": {
-        "days": 3,
-        "ct": 2
-      }
     }
   ],
   "log": [
-    "交易日序列 30 个（腾讯），最新 20261228",
-    "复盘日期 20261228，前一交易日 20261225",
-    "指数 6 个",
-    "涨停 44 / 炸板 16 / 跌停 46",
-    "昨日(20261225)涨停 24 家",
-    "行业板块 450 个",
+    "交易日序列 30 个（腾讯），最新 20261229",
+    "复盘日期 20261229，前一交易日 20261228",
+    "涨停 60 / 炸板 15 / 跌停 15",
+    "昨日(20261228)涨停 44 家",
+    "行业板块 0 个",
     "概念板块 0 个",
-    "市场广度 涨 1924 / 跌 3185 / 平 183",
-    "板块多周期涨幅：成功 4 / 尝试 6",
+    "板块多周期涨幅：成功 0 / 尝试 0",
     "量能序列 6 日"
   ],
   "errors": [
-    "板块分页 6 失败: mirror-exhausted api/qt/clist/get?pn=6&pz=90&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m",
-    "板块分页 1 失败: mirror-exhausted api/qt/clist/get?pn=1&pz=40&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m"
+    "指数快照失败: mirror-exhausted api/qt/ulist.np/get?fltt=2&secids=1.000001,0.399001,0.399006,1.000688,0.3",
+    "板块分页 1 失败: mirror-exhausted api/qt/clist/get?pn=1&pz=90&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m",
+    "板块分页 1 失败: mirror-exhausted api/qt/clist/get?pn=1&pz=40&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m",
+    "广度字段为空"
   ]
 }
